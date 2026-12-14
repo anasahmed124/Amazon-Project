@@ -1,0 +1,22 @@
+body {
+  font-family: Arial;
+  background-color: rgba(60, 118, 255, 0.8);
+}
+
+#input {
+  padding: 10px;
+  border: 1.5px solid rgb(44, 44, 255);
+  border-radius: 5px;
+  justify-content: center;
+}
+#add-btn {
+  padding: 11px;
+  border: none;
+  color: white;
+  background-color: rgb(44, 44, 255);
+  border-radius: 5px;
+  font-weight: bold;
+  margin-left: 10px;
+  justify-content: center;
+  cursor: pointer;
+}
