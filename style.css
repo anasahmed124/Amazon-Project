@@ -1,22 +1,80 @@
 body {
-  font-family: Arial;
-  background-color: rgba(60, 118, 255, 0.8);
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #f5f5f5;
+  position: relative;
 }
 
-#input {
-  padding: 10px;
-  border: 1.5px solid rgb(44, 44, 255);
-  border-radius: 5px;
+.product-container {
+  width: 180px;
+  height: 300px;
+  align-items: center;
   justify-content: center;
 }
-#add-btn {
-  padding: 11px;
-  border: none;
+.product-image {
+  height: 162.2px;
+  width: 180px;
+  display: block;
+}
+.header {
+  display: flex;
+  align-items: center;
+  padding: 10px;
+  background-color: #000000;
   color: white;
-  background-color: rgb(44, 44, 255);
-  border-radius: 5px;
-  font-weight: bold;
-  margin-left: 10px;
-  justify-content: center;
+  width: 100%;
+  max-height: 40px;
+}
+#amazon-logo {
+  padding: 0px;
+  width: 100px;
+  border: none;
   cursor: pointer;
+}
+#amazon-btn {
+  background-color: transparent;
+  padding: 0px;
+  border: none;
+  cursor: pointer;
+  padding-left: 10px;
+  padding-top: 8px;
+}
+#product-input {
+  padding: 12px;
+  width: 800px;
+
+  margin-left: 210px;
+  border: none;
+  border-radius: 4px;
+  font-size: 15px;
+  padding-left: 17px;
+}
+.search-bar {
+  display: flex;
+  align-items: center;
+  margin-left: 10px;
+}
+#search-btn {
+  background-color: #febd69;
+  border: none;
+  padding: 5px 10px;
+  cursor: pointer;
+  border-radius: 4px;
+}
+#search-logo {
+  width: 25px;
+  height: 27px;
+}
+
+#cart-btn,
+#return-btn {
+  position: absolute;
+  right: 15px;
+  top: 20px;
+  border: none;
+  cursor: pointer;
+}
+#return-btn {
+  margin-right: 70px;
 }
