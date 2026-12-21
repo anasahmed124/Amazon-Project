@@ -1,0 +1,1026 @@
+"use strict";(self.webpackChunk_N_E=self.webpackChunk_N_E||[]).push([[27478],{27478:(e,n,t)=>{t.d(n,{BK:()=>b,F7:()=>x,MN:()=>S,S4:()=>v,XB:()=>h.XB,aE:()=>k,getPlaygroundLanguage:()=>_,jJ:()=>T,playgroundLanguageUrlId:()=>h.q9,yw:()=>y});var o=t(60998),a=t(32070),r=t(65533),i=t(93677),l=t(94792),s=t(83654),d=t(84702),p=t(58464),c=t(99886),m=t(47522),u=t(56282),f=t(47699),g=t(6750),h=t(83212);let y=[{id:"python",name:"Python",iconId:o.FI.python,filename:"main.py",hello:'name = input()\nage = int(input())\nprint(f"Hello, {name}! You are {age} years old.")\n',embedHello:'name = input("What is your name? ")\nage = int(input("How old are you? "))\nprint(f"Hello, {name}! You are {age} years old.")\n',stdin:"Alice\n30\n",popular:!0},{id:"javascript",name:"JavaScript",iconId:o.FI.js,filename:"index.js",hello:"const fs = require('fs');\nconst [name, ageStr] = fs\n    .readFileSync(0, \"utf8\")\n    .trim()\n    .split('\\n');\nconst age = parseInt(ageStr, 10);\nconsole.log(`Hello, ${name}! You are ${age} years old.`);\n",stdin:"Alice\n30\n",popular:!0},{id:"java",name:"Java",iconId:o.FI.java,filename:"Main.java",hello:'import java.util.Scanner;\n\npublic class Main {\n    public static void main(String[] args) {\n        Scanner in = new Scanner(System.in);\n        String name = in.nextLine();\n        int age = Integer.parseInt(in.nextLine());\n        System.out.printf("Hello, %s! You are %d years old.%n", name, age);\n    }\n}\n',stdin:"Alice\n30\n",popular:!0},{id:"cpp",name:"C++",iconId:o.FI.cpp,filename:"main.cpp",hello:'#include <iostream>\n#include <string>\n\nint main() {\n    std::string name;\n    int age;\n    std::cin >> name >> age;\n    std::cout << "Hello, " << name\n              << "! You are " << age\n              << " years old." << std::endl;\n    return 0;\n}\n',stdin:"Alice\n30\n",popular:!0},{id:"typescript",name:"TypeScript",iconId:o.FI.typescript,filename:"index.ts",hello:"declare function require(m: string): any;\n\nconst fs = require('fs');\nconst [name, ageStr]: string[] = fs\n    .readFileSync(0, \"utf8\")\n    .trim()\n    .split('\\n');\nconst age: number = parseInt(ageStr, 10);\nconsole.log(`Hello, ${name}! You are ${age} years old.`);\n",stdin:"Alice\n30\n",popular:!0},{id:"c",name:"C",iconId:o.FI.c,filename:"main.c",hello:'#include <stdio.h>\n\nint main(void) {\n    char name[64];\n    int age;\n    scanf("%63s", name);\n    scanf("%d", &age);\n    printf("Hello, %s! You are %d years old.\\n", name, age);\n    return 0;\n}\n',stdin:"Alice\n30\n",popular:!0},{id:"csharp",name:"C#",iconId:o.FI.csharp,filename:"Program.cs",hello:'using System;\n\nclass Program {\n    static void Main() {\n        string name = Console.ReadLine();\n        int age = int.Parse(Console.ReadLine());\n        Console.WriteLine($"Hello, {name}! You are {age} years old.");\n    }\n}\n',stdin:"Alice\n30\n",popular:!0},{id:"go",name:"Go",iconId:o.FI.go,filename:"main.go",hello:'package main\n\nimport (\n    "bufio"\n    "fmt"\n    "os"\n    "strconv"\n)\n\nfunc main() {\n    scanner := bufio.NewScanner(os.Stdin)\n    scanner.Scan()\n    name := scanner.Text()\n    scanner.Scan()\n    age, _ := strconv.Atoi(scanner.Text())\n    fmt.Printf("Hello, %s! You are %d years old.\\n", name, age)\n}\n',stdin:"Alice\n30\n",popular:!1},{id:"ruby",name:"Ruby",iconId:o.FI.ruby,filename:"main.rb",hello:'name = gets.chomp\nage = gets.to_i\nputs "Hello, #{name}! You are #{age} years old."\n',stdin:"Alice\n30\n",popular:!1},{id:"rust",name:"Rust",iconId:o.FI.rust,filename:"main.rs",hello:'use std::io::{self, BufRead};\n\nfn main() {\n    let stdin = io::stdin();\n    let mut lines = stdin.lock().lines();\n    let name = lines.next().unwrap().unwrap();\n    let age: u32 = lines.next().unwrap().unwrap().trim().parse().unwrap();\n    println!("Hello, {}! You are {} years old.", name, age);\n}\n',stdin:"Alice\n30\n",popular:!1},{id:"php",name:"PHP",iconId:o.FI.php,filename:"index.php",hello:'<?php\n$name = trim(fgets(STDIN));\n$age = intval(trim(fgets(STDIN)));\necho "Hello, $name! You are $age years old.\\n";\n',stdin:"Alice\n30\n",popular:!1},{id:"dart",name:"Dart",iconId:o.FI.dart,filename:"main.dart",hello:"import 'dart:io';\n\nvoid main() {\n  String? name = stdin.readLineSync();\n  String? ageStr = stdin.readLineSync();\n  int age = int.parse(ageStr!);\n  print(\"Hello, $name! You are $age years old.\");\n}\n",stdin:"Alice\n30\n",popular:!1},{id:"lua",name:"Lua",iconId:o.FI.lua,filename:"main.lua",hello:'local name = io.read()\nlocal age = tonumber(io.read())\nprint(string.format("Hello, %s! You are %d years old.", name, age))\n',stdin:"Alice\n30\n",popular:!1},{id:"gdscript",name:"GDScript",iconId:o.FI.gdscript,filename:"main.gd",hello:'extends Node\n\nfunc _ready():\n	var player := OS.read_string_from_stdin()\n	var age := int(OS.read_string_from_stdin())\n	print("Hello, %s! You are %d years old." % [player, age])\n',stdin:"Alice\n30\n",popular:!1},{id:"luau",name:"Luau",iconId:o.FI.luau,filename:"main.luau",hello:'local name: string = io.read()\nlocal age: number = io.read("*n")\nprint(`Hello, {name}! You are {age} years old.`)\n',stdin:"Alice\n30\n",popular:!1},{id:"roblox",name:"Roblox",iconId:o.FI.robloxScripting,filename:"script.luau",variant:"roblox",hello:r.Lx,landingId:"roblox-scripting",popular:!1},{id:"plc",name:"PLC",iconId:o.FI.plc,filename:"program.st",variant:"plc",hello:"Motor := (Start OR Motor) AND Stop AND Overload;\n",landingId:"plc",popular:!1},{id:"arduino",name:"Arduino",iconId:o.FI.arduino,filename:"sketch.ino",variant:"arduino",hello:"void setup() {\n  pinMode(LED_BUILTIN, OUTPUT);\n}\n\nvoid loop() {\n  digitalWrite(LED_BUILTIN, HIGH);\n  delay(500);\n  digitalWrite(LED_BUILTIN, LOW);\n  delay(500);\n}\n",popular:!1},{id:"swift",name:"Swift",iconId:o.FI.swift,filename:"main.swift",hello:'let name = readLine()!\nlet age = Int(readLine()!)!\nprint("Hello, \\(name)! You are \\(age) years old.")\n',stdin:"Alice\n30\n",popular:!1},{id:"kotlin",name:"Kotlin",iconId:o.FI.kotlin,filename:"Main.kt",hello:'fun main() {\n    val name = readLine()!!\n    val age = readLine()!!.toInt()\n    println("Hello, $name! You are $age years old.")\n}\n',stdin:"Alice\n30\n",popular:!1},{id:"html",name:"Web",iconId:o.FI.html,filename:"index.html",variant:"web",hello:"",popular:!1},{id:"react",name:"React",iconId:o.FI.react,filename:"App.jsx",variant:"react",hello:"",popular:!1},{id:"swiftui",name:"SwiftUI",iconId:o.FI.swiftui,filename:"ContentView.swift",variant:"swiftui",hello:'import SwiftUI\n\nstruct TodoItem: Identifiable {\n    let id = UUID()\n    var title: String\n    var done = false\n}\n\nstruct ContentView: View {\n    @State private var items = [\n        TodoItem(title: "Run SwiftUI in the browser", done: true),\n        TodoItem(title: "Tap a task to check it off"),\n        TodoItem(title: "Add a task of your own"),\n    ]\n    @State private var newTitle = ""\n\n    var remaining: Int {\n        items.filter { !$0.done }.count\n    }\n\n    var body: some View {\n        NavigationStack {\n            List {\n                Section("\\(remaining) left to do") {\n                    ForEach($items) { $item in\n                        Toggle(item.title, isOn: $item.done)\n                    }\n                }\n                Section {\n                    HStack {\n                        TextField("New task", text: $newTitle)\n                        Button("Add") {\n                            items.append(TodoItem(title: newTitle))\n                            newTitle = ""\n                        }\n                        .disabled(newTitle.isEmpty)\n                    }\n                }\n            }\n            .navigationTitle("My Tasks")\n        }\n    }\n}\n',popular:!1},{id:"flutter",name:"Flutter",iconId:o.FI.flutter,filename:"lib/main.dart",variant:"flutter",hello:c.b4,popular:!1},{id:"postgresql",name:"PostgreSQL",iconId:o.FI.postgresql,filename:"query.sql",variant:"sql",hello:"SELECT name, salary FROM employees\nWHERE name ILIKE 'a%'\nORDER BY salary DESC;\n",popular:!1},{id:"mysql",name:"MySQL",iconId:o.FI.mysql,filename:"query.sql",variant:"sql",hello:"SELECT `name`, `department`, `salary` FROM `employees`\nORDER BY `salary` DESC\nLIMIT 3;\n",popular:!1},{id:"sql",name:"SQL",iconId:o.FI.sqlite,filename:"query.sql",docsSlug:"sqlite",variant:"sql",hello:"SELECT e.name, e.department, e.salary, d.budget\nFROM employees AS e\nJOIN departments AS d ON d.name = e.department\nORDER BY e.salary DESC;\n",popular:!1},{id:"matplotlib",name:"Matplotlib",iconId:o.FI.python,filename:"main.py",variant:"ml",hello:i.Cu,landingId:"machine-learning",learnName:"Machine Learning",popular:!1},{id:"pygame",name:"Pygame",iconId:o.FI.python,filename:"main.py",variant:"pygame",hello:l.In,landingId:"pygame",learnName:"Pygame",stagedLanding:{landingId:"python-game-development",learnName:"Pygame"},popular:!1},{id:"godot",name:"Godot",iconId:o.FI.godot,filename:"player.gd",variant:"godot",hello:s.I[0].files[s.I[0].main],landingId:"godot",learnName:"Godot",popular:!1},{id:"unity",name:"Unity",iconId:o.FI.unity,filename:u.Up[0].main,variant:"unity",hello:u.I2,landingId:"unity",popular:!1},{id:"django",name:"Django",iconId:o.FI.django,filename:"views.py",variant:"django",hello:d.QK.files[d.QK.main],landingId:"django",learnName:"Django",stagedLanding:{landingId:"python",learnName:"Python"},popular:!1},{id:"express",name:"Express",iconId:o.FI.nodejs,filename:"server.js",variant:"express",hello:p.jx.files[p.jx.main],landingId:"nodejs",learnName:"Node.js",popular:!1},{id:"turtle",name:"Python Turtle",iconId:o.FI.python,filename:"main.py",variant:"turtle",hello:m.x,landingId:"python",learnName:"Python",docsSlug:"python",popular:!1},{id:"excel",name:"Excel",iconId:o.FI.excel,filename:"workbook.xlsx",variant:"excel",hello:"",popular:!1},{id:"r",name:"R",iconId:o.FI.r,filename:"script.R",hello:'lines <- readLines(con="stdin", n=2, warn=FALSE)\nname <- lines[1]\nage <- as.integer(lines[2])\ncat(sprintf("Hello, %s! You are %d years old.\\n", name, age))\n',stdin:"Alice\n30\n",popular:!1},{id:"terminal",name:"Terminal",learnName:"Linux",iconId:o.FI.terminal,filename:"script.sh",variant:"terminal",hello:'echo "Hello World!"',popular:!1},{id:"git",name:"Git",iconId:o.FI.git,filename:"script.sh",variant:"git",hello:a.T$,popular:!1},{id:"zero",name:"Zero",iconId:o.FI.zero,filename:"main.0",hello:'pub fun main(world: World) -> Void raises {\n  let who = std.args.get(1)\n  if who.has {\n    check world.out.write("Hello, ")\n    check world.out.write(who.value)\n    check world.out.write("!\\n")\n  }\n}\n',args:["Zero"],supportsStdin:!1,supportsArgs:!0,popular:!1},{id:"solidity",name:"Solidity",iconId:o.FI.solidity,filename:"Contract.sol",variant:"solidity",hello:'// SPDX-License-Identifier: UNLICENSED\npragma solidity ^0.8.0;\nimport "forge-std/console.sol";\n\ncontract Counter {\n    uint256 public count;\n    event Counted(uint256 value);\n\n    function main() external {\n        count = 42;\n        emit Counted(42);\n        console.log("count set to:", count);\n    }\n}\n',popular:!1},{id:"verilog",name:"Verilog",iconId:o.FI.verilog,filename:"main.v",variant:"verilog",hello:null,popular:!1},{id:"assembly",name:"Assembly",iconId:o.FI.assembly,filename:"main.asm",hello:"section .data\n    prompt db 'Hello, '\n    prompt_len equ $ - prompt\n    bang db '!', 10\n    bang_len equ $ - bang\n\nsection .bss\n    name resb 64\n\nsection .text\n    global _start\n\n_start:\n    ; read up to 63 bytes of the name from stdin (fd 0)\n    mov rax, 0          ; sys_read\n    mov rdi, 0          ; stdin\n    mov rsi, name\n    mov rdx, 63\n    syscall\n    mov r12, rax        ; bytes read\n\n    ; drop the trailing newline if present\n    cmp r12, 0\n    jle no_trim\n    mov bl, [name + r12 - 1]\n    cmp bl, 10\n    jne no_trim\n    dec r12\nno_trim:\n\n    ; write \"Hello, \"\n    mov rax, 1          ; sys_write\n    mov rdi, 1          ; stdout\n    mov rsi, prompt\n    mov rdx, prompt_len\n    syscall\n\n    ; write the name\n    mov rax, 1\n    mov rdi, 1\n    mov rsi, name\n    mov rdx, r12\n    syscall\n\n    ; write \"!\\n\"\n    mov rax, 1\n    mov rdi, 1\n    mov rsi, bang\n    mov rdx, bang_len\n    syscall\n\n    ; exit(0)\n    mov rax, 60         ; sys_exit\n    xor rdi, rdi\n    syscall\n",stdin:"Alice\n",popular:!1},{id:"cobol",name:"COBOL",iconId:o.FI.cobol,filename:"main.cob",variant:"cobol",hello:f.g[0].code,stdin:f.g[0].stdin,landingId:"cobol",stagedHomeId:"cobol",popular:!1}].filter(e=>!e.stagedHomeId||!g.j.has(e.stagedHomeId)),b=[{id:"counter",nameKey:"verilog_example_counter_name",plusargs:[{key:"PERIOD",value:"5"},{key:"RUNTIME",value:"80"},{key:"VERBOSE",value:""}],code:'// 4-bit synchronous counter - DUT plus a small testbench.\n// Edit the +PERIOD / +RUNTIME / +VERBOSE plusargs in the panel\n// below and press Run. Output appears on the right; the Waveform\n// tab plots the signals dumped by $dumpfile/$dumpvars.\n\nmodule counter(\n    input  wire       clk,\n    input  wire       reset,\n    output reg  [3:0] count\n);\n    always @(posedge clk or posedge reset) begin\n        if (reset)\n            count <= 4\'b0;\n        else\n            count <= count + 1\'b1;\n    end\nendmodule\n\nmodule test;\n    reg clk;\n    reg reset;\n    wire [3:0] count;\n\n    integer period;    // half-period of the clock, in time units\n    integer runtime;   // total simulation time\n    reg     verbose;\n\n    // Instantiate the device under test.\n    counter dut(.clk(clk), .reset(reset), .count(count));\n\n    // Free-running clock - the HDL idiom. Toggles every PERIOD time units.\n    always #(period) clk = ~clk;\n\n    // Print on every rising edge so stdout lines up with the waveform.\n    always @(posedge clk) begin\n        if (verbose)\n            $display("t=%0t  count=%0d", $time, count);\n    end\n\n    initial begin\n        // Make the Waveform tab work - VCD output is written here.\n        $dumpfile("dump.vcd");\n        $dumpvars(0, test);\n\n        // Defaults; override from the plusargs panel below.\n        if (!$value$plusargs("PERIOD=%d",  period))  period  = 5;\n        if (!$value$plusargs("RUNTIME=%d", runtime)) runtime = 80;\n        verbose = $test$plusargs("VERBOSE") != 0;\n\n        clk   = 0;\n        reset = 1;\n        #(period * 2) reset = 0;\n        #(runtime)    $finish;\n    end\nendmodule\n'},{id:"mux4",nameKey:"verilog_example_mux4_name",plusargs:[],code:"// 4-to-1 multiplexer - purely combinational.\n// No clock; the Waveform tab will show inputs/outputs change at the\n// times the testbench drives them.\n\nmodule mux4(\n    input  wire [3:0] in0,\n    input  wire [3:0] in1,\n    input  wire [3:0] in2,\n    input  wire [3:0] in3,\n    input  wire [1:0] sel,\n    output reg  [3:0] out\n);\n    always @(*) begin\n        case (sel)\n            2'b00: out = in0;\n            2'b01: out = in1;\n            2'b10: out = in2;\n            2'b11: out = in3;\n        endcase\n    end\nendmodule\n\nmodule test;\n    reg  [3:0] in0, in1, in2, in3;\n    reg  [1:0] sel;\n    wire [3:0] out;\n\n    mux4 dut(.in0(in0), .in1(in1), .in2(in2), .in3(in3),\n             .sel(sel), .out(out));\n\n    initial begin\n        $dumpfile(\"dump.vcd\");\n        $dumpvars(0, test);\n\n        in0 = 4'hA; in1 = 4'hB; in2 = 4'hC; in3 = 4'hD;\n\n        sel = 2'b00; #5 $display(\"sel=00 -> out=%h\", out);\n        sel = 2'b01; #5 $display(\"sel=01 -> out=%h\", out);\n        sel = 2'b10; #5 $display(\"sel=10 -> out=%h\", out);\n        sel = 2'b11; #5 $display(\"sel=11 -> out=%h\", out);\n\n        $finish;\n    end\nendmodule\n"}];y.find(e=>"verilog"===e.id).hello=b[0].code;let _=e=>{let n=(0,h.mM)(e);return y.find(e=>e.id===n)||null},v=[{path:"index.html",main:!0,payload:'<!doctype html>\n<html lang="en">\n    <head>\n        <meta charset="utf-8" />\n        <title>My Playground</title>\n        <link rel="stylesheet" href="styles.css" />\n    </head>\n    <body>\n        <h1 id="greeting">Hello, world!</h1>\n        <button id="btn">Click me</button>\n        <script src="script.js"><\/script>\n    </body>\n</html>\n'},{path:"styles.css",main:!1,payload:"body {\n    font-family: system-ui, sans-serif;\n    padding: 24px;\n    color: #1b1b1f;\n}\n\n#greeting {\n    color: #3b82f6;\n}\n\nbutton {\n    padding: 8px 16px;\n    border-radius: 6px;\n    border: 1px solid #d1d5db;\n    cursor: pointer;\n}\n"},{path:"script.js",main:!1,payload:"document.getElementById('btn').addEventListener('click', () => {\n    document.getElementById('greeting').textContent = 'You clicked!';\n});\n"}],S=[{path:"App.jsx",main:!1,payload:"import { useState } from 'react';\n\nfunction Counter({ label }) {\n    const [count, setCount] = useState(0);\n    return (\n        <button className=\"counter\" onClick={() => setCount(count + 1)}>\n            {label}: {count}\n        </button>\n    );\n}\n\nexport default function App() {\n    const [tasks, setTasks] = useState(['Learn JSX', 'Try useState']);\n    const [text, setText] = useState('');\n\n    const addTask = () => {\n        if (!text.trim()) return;\n        setTasks([...tasks, text.trim()]);\n        console.log('Added:', text.trim());\n        setText('');\n    };\n\n    return (\n        <main className=\"app\">\n            <h1>Hello, React!</h1>\n            <Counter label=\"Clicks\" />\n            <div className=\"row\">\n                <input\n                    value={text}\n                    onChange={(e) => setText(e.target.value)}\n                    onKeyDown={(e) => e.key === 'Enter' && addTask()}\n                    placeholder=\"Add a task\"\n                />\n                <button onClick={addTask}>Add</button>\n            </div>\n            <ul>\n                {tasks.map((task, i) => (\n                    <li key={i}>{task}</li>\n                ))}\n            </ul>\n        </main>\n    );\n}\n"},{path:"styles.css",main:!1,payload:".app {\n    font-family: system-ui, sans-serif;\n    padding: 24px;\n}\n\nh1 {\n    color: #087ea4;\n}\n\n.row {\n    display: flex;\n    gap: 8px;\n    margin-top: 16px;\n}\n\nbutton,\ninput {\n    padding: 8px 12px;\n    border-radius: 6px;\n    border: 1px solid #9ca3af;\n    font: inherit;\n}\n\nbutton {\n    cursor: pointer;\n}\n"},{path:"main.jsx",main:!1,payload:"import { createRoot } from 'react-dom/client';\nimport App from './App.jsx';\nimport './styles.css';\n\ncreateRoot(document.getElementById('root')).render(<App />);\n"},{path:"index.html",main:!0,payload:'<!doctype html>\n<html lang="en">\n    <head>\n        <meta charset="utf-8" />\n        <title>React Playground</title>\n    </head>\n    <body>\n        <div id="root"></div>\n        <script type="module" src="main.jsx"><\/script>\n    </body>\n</html>\n'}],x="export default function App() {\n    return <div></div>;\n}\n",T=[{name:"employees",columns:[{name:"id",type:"INTEGER"},{name:"name",type:"TEXT"},{name:"department",type:"TEXT"},{name:"salary",type:"INTEGER"}],rows:[[1,"Alice","Engineering",95e3],[2,"Bob","Sales",72e3],[3,"Carol","Engineering",11e4],[4,"Dan","Marketing",68e3],[5,"Eve","Engineering",88e3]]},{name:"departments",columns:[{name:"name",type:"TEXT"},{name:"budget",type:"INTEGER"}],rows:[["Engineering",5e5],["Sales",2e5],["Marketing",15e4]]}],k=["INTEGER","TEXT","REAL","BLOB"]},32070:(e,n,t)=>{t.d(n,{JE:()=>g,T$:()=>y,T8:()=>h,Yr:()=>f,xZ:()=>d});let o="@@coddy-git:step:",a="@@coddy-git:end@@",r=Date.UTC(2024,0,15,9,0,0),i="you@example.com",l=`export GIT_CONFIG_GLOBAL="$PWD/../.gitconfig"; if printf '[user]\\n\\tname = You\\n\\temail = ${i}\\n[init]\\n\\tdefaultBranch = main\\n[advice]\\n\\tdetachedHead = false\\n' > "$GIT_CONFIG_GLOBAL" 2>/dev/null; then :; else unset GIT_CONFIG_GLOBAL; export GIT_AUTHOR_NAME='You' GIT_AUTHOR_EMAIL='${i}' GIT_COMMITTER_NAME='You' GIT_COMMITTER_EMAIL='${i}' GIT_CONFIG_COUNT=1 GIT_CONFIG_KEY_0=init.defaultBranch GIT_CONFIG_VALUE_0=main; fi; export GIT_PAGER=cat; export PAGER=cat; export TERM=dumb`,s=`__cg_snap() {
+printf '\\n${o}%s@@\\n' "$1"
+if git rev-parse --git-dir >/dev/null 2>&1; then
+printf 'R\\n'
+git log --exclude=refs/stash --all --topo-order --format='C %H|%P|%s' 2>/dev/null
+git for-each-ref --format='B %(refname)|%(objectname)|%(*objectname)|%(HEAD)' refs/heads refs/remotes refs/tags 2>/dev/null
+printf 'H %s\\n' "$(git rev-parse --verify -q HEAD 2>/dev/null)"
+printf 'S %s\\n' "$(git symbolic-ref -q --short HEAD 2>/dev/null)"
+git status --porcelain=v2 2>/dev/null | sed 's/^/W /'
+git stash list --format='T %gd|%s' 2>/dev/null
+else
+printf 'N\\n'
+fi
+printf 'X %s\\n' "$3"
+if [ -s "$2" ]; then sed 's/^/E /' "$2"; fi
+printf '${a}\\n'
+}`;function d(e){let n=[];e.forEach((e,t)=>{for(let o of function(e){let n=String(e||"").split("\n"),t=[],o=[],a=null,r=0,i=0,l=null,s=e=>{let n=0,t=[],o="",s=()=>{o&&t.push(o),o=""};for(;n<e.length;){let t=e[n];if(l){if("\\"===t&&'"'===l){o+=e.slice(n,n+2),n+=2;continue}o+=t,t===l&&(l=null),n+=1;continue}if("\\"===t){n+=2;continue}if("#"===t&&!o)break;if("("===t?i+=1:")"===t&&(i=Math.max(0,i-1)),'"'===t||"'"===t){l=t,o+=t,n+=1;continue}if(/\s/.test(t)||";"===t||"&"===t||"|"===t){s(),n+=1;continue}o+=t,n+=1}s();for(let e=0;e<t.length;e+=1){let n=t[e];"if"===n||"for"===n||"while"===n||"until"===n||"case"===n||"select"===n||"{"===n?r+=1:("fi"===n||"done"===n||"esac"===n||"}"===n)&&(r=Math.max(0,r-1));let o=/^<<-?['"]?([A-Za-z_][A-Za-z0-9_]*)['"]?$/.exec(n);if(o&&null===a)a=o[1];else if(("<<"===n||"<<-"===n)&&null===a&&t[e+1]){let n=/^['"]?([A-Za-z_][A-Za-z0-9_]*)['"]?$/.exec(t[e+1]);n&&(a=n[1])}}};for(let e of n){let n=!1;if(null!==a){if(o.push(e),e.trim()!==a)continue;a=null}else o.push(e),s(e),n=/\\$/.test(e);if(l||null!==a||r>0||i>0||n)continue;let d=o.join("\n");o=[],""!==d.trim()&&t.push(d)}if(o.length){let e=o.join("\n");""!==e.trim()&&t.push(e)}return t}(e))n.push({entryIndex:t,command:o})});let t=e.length-1,o=n.length<=60,a=[l,s,'__cg_errf="$PWD/../.cg_err"',': > "$__cg_errf" 2>/dev/null || __cg_errf=/dev/null'];return n.forEach((e,i)=>{let l=o||e.entryIndex===t||i+1===n.length||n[i+1].entryIndex!==e.entryIndex;e.snapshot=l;let s=new Date(r+6e4*i).toISOString().replace(/\.\d+Z$/," +0000");a.push(`export GIT_AUTHOR_DATE='${s}' GIT_COMMITTER_DATE='${s}'`),a.push(`{ ${e.command}
+} 2>"$__cg_errf"`),a.push("__cg_rc=$?"),l&&a.push(`__cg_snap ${i} "$__cg_errf" "$__cg_rc"`),a.push(': > "$__cg_errf" 2>/dev/null')}),{script:a.join("\n"),steps:n}}let p=()=>({repo:!1,commits:[],refs:[],head:{hash:null,branch:null},status:{staged:[],modified:[],untracked:[],conflicts:[]},stashes:[]}),c=e=>e.startsWith("refs/heads/")?"branch":e.startsWith("refs/remotes/")?"remote":e.startsWith("refs/tags/")?"tag":null,m=e=>e.replace(/^refs\/heads\//,"").replace(/^refs\/remotes\//,"").replace(/^refs\/tags\//,""),u=(e,n)=>{let t=e[0];if("?"===t)return void n.untracked.push(e.slice(2));if("u"===t){let t=e.split(" ");n.conflicts.push(t.slice(10).join(" "));return}if("1"!==t&&"2"!==t)return;let o=e.split(" "),a=o[1]||"..",r=o.slice("1"===t?8:9).join(" ");"2"===t&&(r=r.split("	")[0]),"."!==a[0]&&n.staged.push(r),"."!==a[1]&&n.modified.push(r)};function f(e,n,t=""){let{results:r,tail:i}=function(e){let n=String(e||""),t=new Map,r=0,i="";for(;;){let e=n.indexOf(o,r);if(-1===e){i=n.slice(r);break}let l=n.indexOf("@@",e+o.length),s=n.indexOf(a,e);if(-1===l||-1===s){i=n.slice(r);break}let d=Number(n.slice(e+o.length,l)),f=n.slice(r,e);f.endsWith("\n")&&(f=f.slice(0,-1));let{snapshot:g,stderr:h,exitCode:y}=function(e){let n=p(),t=[],o=0;for(let a of String(e||"").split("\n")){if(!a)continue;let e=a[0],r=a.slice(2);if("R"===e)n.repo=!0;else if("N"===e)n.repo=!1;else if("C"===e){let[e,t,...o]=r.split("|");e&&n.commits.push({hash:e,parents:t?t.split(" ").filter(Boolean):[],subject:o.join("|")})}else if("B"===e){let[e,t,o,a]=r.split("|"),i=c(e||"");i&&n.refs.push({name:m(e),kind:i,hash:o||t,isHead:"*"===a})}else if("H"===e)n.head.hash=r||null;else if("S"===e)n.head.branch=r||null;else if("W"===e)u(r,n.status);else if("T"===e){let[e,...t]=r.split("|");n.stashes.push({ref:e,subject:t.join("|")})}else"X"===e?o=Number(r)||0:"E"===e&&t.push(r)}return{snapshot:n,stderr:t.join("\n"),exitCode:o}}(n.slice(l+2,s));t.set(d,{stdout:f,stderr:h,exitCode:y,snapshot:g}),"\n"===n[r=s+a.length]&&(r+=1)}return{results:t,tail:i}}(n),l=[],s=p(),d=[],g=[],h=e.length?e[e.length-1].entryIndex:0,y="",b=!1,_=!0;return e.forEach((e,n)=>{let t=r.get(n);if(t&&!b){s=t.snapshot;let o=y?`${y}
+${t.stdout}`:t.stdout;y="",l.push({index:n,entryIndex:e.entryIndex,command:e.command,stdout:o,stderr:t.stderr,exitCode:t.exitCode,status:0===t.exitCode?"ok":"failed",snapshot:t.snapshot}),e.entryIndex===h&&(o&&d.push(o),t.stderr&&g.push(t.stderr));return}(e.snapshot||b)&&(b=!0,_=!1),l.push({index:n,entryIndex:e.entryIndex,command:e.command,stdout:"",stderr:"",exitCode:b?null:0,status:b?"missing":"skipped",snapshot:s})}),i.trim()&&d.push(i.replace(/\n$/,"")),!_&&t&&t.trim()&&g.push(t.replace(/\n$/,"")),{timeline:l,stdout:d.join("\n"),stderr:g.join("\n"),complete:_,parsed:r.size>0}}function g(e,n){if(!Array.isArray(e)||0===e.length)return n;let t=[],o=!0;for(let a=0;a<n.length;a+=1){let r=n[a],i=e[a];o=o&&!!i&&i.command===r.command,"skipped"===r.status&&o&&("ok"===i.status||"failed"===i.status)?t.push({...i,index:r.index,entryIndex:r.entryIndex}):t.push(r)}return t}function h(e,n){let t=new Map;for(let n of e.commits)t.set(n.hash,{...n,ghost:!1});if(n&&n.repo)for(let e of n.commits)t.has(e.hash)||t.set(e.hash,{...e,ghost:!0});for(let e of t.values())e.parents=e.parents.filter(e=>t.has(e));let o=new Map,a=(e,n=new Set)=>{if(o.has(e))return o.get(e);if(n.has(e))return 0;n.add(e);let r=t.get(e),i=0;for(let e of r.parents)i=Math.max(i,a(e,n)+1);return o.set(e,i),i};for(let e of t.keys())a(e);let r=new Map,i=0;for(let n of e.commits)r.set(n.hash,i++);if(n)for(let e of n.commits)r.has(e.hash)||r.set(e.hash,i++);let l=e.refs.find(e=>"branch"===e.kind&&"main"===e.name)||e.refs.find(e=>"branch"===e.kind&&"master"===e.name)||e.refs.find(e=>"branch"===e.kind&&e.isHead)||null,s=new Set;if(l&&t.has(l.hash)){let e=[l.hash];for(;e.length;){let n=e.pop();if(s.has(n))continue;s.add(n);let o=t.get(n);o.parents[0]&&e.push(o.parents[0])}}let d=[...t.values()].sort((e,n)=>{let t=o.get(e.hash)-o.get(n.hash);if(0!==t)return t;let a=+!s.has(e.hash),i=+!s.has(n.hash);return a!==i?a-i:r.get(n.hash)-r.get(e.hash)}),p=new Set,c=new Map,m=(e,n,t)=>{for(let o=n;o<=t;o+=1)if(p.has(`${e}:${o}`))return!1;return!0},u=0,f=[];for(let e of d){let n=o.get(e.hash),t=-1,a=e.parents[0];if(void 0!==a){let e=c.get(a);m(e,o.get(a)+1,n)&&(t=e)}if(-1===t){let e=void 0!==a?o.get(a)+1:n;for(let o=0;;o+=1)if(m(o,e,n)){t=o;break}}c.set(e.hash,t),u=Math.max(u,t+1);let r=void 0!==a?o.get(a)+1:n;for(let e=r;e<=n;e+=1)p.add(`${t}:${e}`);f.push({hash:e.hash,short:e.hash.slice(0,7),subject:e.subject,col:n,lane:t,ghost:e.ghost,refs:[],isHead:!1})}let g=new Map(f.map(e=>[e.hash,e]));for(let n of e.refs){let e=g.get(n.hash);e&&e.refs.push(n)}e.head.hash&&g.has(e.head.hash)&&(g.get(e.head.hash).isHead=!0);let h=[];for(let e of t.values())e.parents.forEach((n,o)=>{h.push({from:n,to:e.hash,second:o>0,ghost:e.ghost||t.get(n).ghost})});return{nodes:f,edges:h,cols:f.length?Math.max(...f.map(e=>e.col))+1:0,lanes:u}}let y='git init\necho "hello" > app.txt\ngit add app.txt\ngit commit -m "Add app.txt"\ngit checkout -b feature\necho "new feature" >> app.txt\ngit commit -am "Work on feature"\ngit checkout main\necho "fix" > fix.txt\ngit add fix.txt\ngit commit -m "Hotfix on main"\ngit merge feature\ngit log --oneline --graph --all'},47522:(e,n,t)=>{t.d(n,{Z:()=>o,x:()=>a});let o=[{id:"square",nameKey:"turtle_example_square",code:'import turtle\n\nt = turtle.Turtle()\nt.color("royalblue")\nt.pensize(4)\n\nfor side in range(4):\n    t.forward(150)\n    t.left(90)\n\nturtle.done()\n'},{id:"spiral",nameKey:"turtle_example_spiral",code:'import turtle\n\nt = turtle.Turtle()\nt.speed(0)\nt.pensize(2)\ncolors = ["red", "orange", "gold",\n          "green", "blue", "purple"]\n\nfor i in range(90):\n    t.pencolor(colors[i % 6])\n    t.forward(i * 2)\n    t.left(59)\n\nturtle.done()\n'},{id:"random_walk",nameKey:"turtle_example_random_walk",code:'import random\nimport turtle\n\nt = turtle.Turtle()\nt.speed(0)\nt.pensize(3)\ncolors = ["teal", "coral", "slateblue"]\n\nfor step in range(150):\n    t.pencolor(random.choice(colors))\n    t.setheading(random.choice([0, 90, 180, 270]))\n    t.forward(12)\n\nturtle.done()\n'},{id:"colors",nameKey:"turtle_example_colors",code:"import turtle\n\nturtle.colormode(255)\nt = turtle.Turtle()\nt.speed(0)\nt.pensize(2)\n\nfor i in range(36):\n    t.pencolor(255 - i * 7, i * 7, 200)\n    t.circle(90)\n    t.left(10)\n\nturtle.done()\n"},{id:"input",nameKey:"turtle_example_input",code:'import turtle\n\nsides = int(input("How many sides? "))\nsize = int(input("Side length? "))\n\nt = turtle.Turtle()\nt.color("darkorange", "gold")\nt.begin_fill()\nfor side in range(sides):\n    t.forward(size)\n    t.left(360 / sides)\nt.end_fill()\n\nprint(f"{sides} sides of length {size}")\nturtle.done()\n'}],a=o[0].code},47699:(e,n,t)=>{t.d(n,{N:()=>a,g:()=>o});let o=[{id:"hello",labelKey:"cobol_example_hello",label:"Hello",code:'      *> Read a name and greet it.\n       IDENTIFICATION DIVISION.\n       PROGRAM-ID. HELLO.\n       DATA DIVISION.\n       WORKING-STORAGE SECTION.\n       01 WS-NAME     PIC X(30).\n       PROCEDURE DIVISION.\n           DISPLAY "What is your name?".\n           ACCEPT WS-NAME.\n           DISPLAY "Hello, " FUNCTION TRIM(WS-NAME) "!".\n           STOP RUN.\n',stdin:"Ada\n"},{id:"payroll",labelKey:"cobol_example_payroll",label:"Payroll",code:'       IDENTIFICATION DIVISION.\n       PROGRAM-ID. PAYROLL.\n       DATA DIVISION.\n       WORKING-STORAGE SECTION.\n       01 WS-INPUT    PIC X(10).\n       01 WS-HOURS    PIC 9(3)V99.\n       01 WS-RATE     PIC 9(3)V99.\n       01 WS-GROSS    PIC 9(5)V99.\n       01 WS-TAX      PIC 9(5)V99.\n       01 WS-NET      PIC 9(5)V99.\n       01 OUT-MONEY   PIC $$$,$$9.99.\n       PROCEDURE DIVISION.\n      *> Hours on the first line, the hourly rate on the second\n           ACCEPT WS-INPUT.\n           COMPUTE WS-HOURS = FUNCTION NUMVAL(WS-INPUT).\n           ACCEPT WS-INPUT.\n           COMPUTE WS-RATE = FUNCTION NUMVAL(WS-INPUT).\n      *> Hours past 40 are paid one and a half times\n           IF WS-HOURS > 40\n               COMPUTE WS-GROSS ROUNDED = 40 * WS-RATE\n                   + (WS-HOURS - 40) * WS-RATE * 1.5\n           ELSE\n               COMPUTE WS-GROSS ROUNDED = WS-HOURS * WS-RATE\n           END-IF.\n           COMPUTE WS-TAX ROUNDED = WS-GROSS * 0.2.\n           SUBTRACT WS-TAX FROM WS-GROSS GIVING WS-NET.\n           MOVE WS-GROSS TO OUT-MONEY.\n           DISPLAY "Gross pay: " OUT-MONEY.\n           MOVE WS-TAX TO OUT-MONEY.\n           DISPLAY "Tax 20%:   " OUT-MONEY.\n           MOVE WS-NET TO OUT-MONEY.\n           DISPLAY "Net pay:   " OUT-MONEY.\n           STOP RUN.\n',stdin:"45\n22.50\n"},{id:"report",labelKey:"cobol_example_report",label:"Sales report",code:'       IDENTIFICATION DIVISION.\n       PROGRAM-ID. SALESRPT.\n       DATA DIVISION.\n       WORKING-STORAGE SECTION.\n       01 WS-LINE      PIC X(40).\n       01 WS-REGION    PIC X(10).\n       01 WS-AMT-TEXT  PIC X(12).\n       01 WS-AMOUNT    PIC 9(7)V99.\n       01 WS-TOTAL     PIC 9(8)V99 VALUE ZERO.\n       01 WS-COUNT     PIC 9(3) VALUE ZERO.\n       01 DETAIL-LINE.\n           05 D-REGION PIC X(10).\n           05 D-AMOUNT PIC $$,$$$,$$9.99.\n       01 COUNT-LINE.\n           05 FILLER   PIC X(7) VALUE "Lines: ".\n           05 C-COUNT  PIC ZZ9.\n       PROCEDURE DIVISION.\n           DISPLAY "REGION           AMOUNT".\n           DISPLAY "-----------------------".\n      *> One sale per line: region,amount. END stops.\n           PERFORM READ-LINE.\n           PERFORM UNTIL WS-LINE = "END" OR WS-LINE = SPACES\n               UNSTRING WS-LINE DELIMITED BY ","\n                   INTO WS-REGION WS-AMT-TEXT\n               COMPUTE WS-AMOUNT = FUNCTION NUMVAL(WS-AMT-TEXT)\n               ADD WS-AMOUNT TO WS-TOTAL\n               ADD 1 TO WS-COUNT\n               MOVE WS-REGION TO D-REGION\n               MOVE WS-AMOUNT TO D-AMOUNT\n               DISPLAY DETAIL-LINE\n               PERFORM READ-LINE\n           END-PERFORM.\n           DISPLAY "-----------------------".\n           MOVE "TOTAL" TO D-REGION.\n           MOVE WS-TOTAL TO D-AMOUNT.\n           DISPLAY DETAIL-LINE.\n           MOVE WS-COUNT TO C-COUNT.\n           DISPLAY COUNT-LINE.\n           STOP RUN.\n       READ-LINE.\n           MOVE SPACES TO WS-LINE.\n           ACCEPT WS-LINE.\n',stdin:"North,1250.50\nSouth,980\nEast,2310.75\nWest,499.99\nEND\n"}],a=e=>o.find(n=>n.id===e)||o[0]},56282:(e,n,t)=>{t.d(n,{Bd:()=>s,I2:()=>d,LP:()=>i,Up:()=>l,sd:()=>p,tK:()=>c});var o=t(78527);let a={"coin-rush":"Coin rush",platformer:"Platformer","brick-breaker":"Brick breaker"},r={"coin-rush":"Ball.cs",platformer:"Player.cs","brick-breaker":"Paddle.cs"},i="scene.txt",l=o.Vo.map(e=>({id:e.id,labelKey:`unity_example_${e.id.replace(/-/g,"_")}`,label:a[e.id]??e.id,main:r[e.id]??e.files[0].name,scene:e.scene,files:Object.fromEntries(e.files.map(e=>[e.name,e.source]))}));function s(e){return l.find(n=>n.id===e)??l[0]}let d=l[0].files[l[0].main];function p(e){return Object.entries(e).filter(([e])=>e.endsWith(".cs")).map(([e,n])=>({path:e,payload:n}))}function c(e,n){let t=Object.keys(n).filter(e=>e.endsWith(".cs")),o=Object.keys(e.files);return t.length===o.length&&o.every(t=>n[t]===e.files[t])}},58464:(e,n,t)=>{t.d(n,{ZW:()=>o,_g:()=>a,jx:()=>r});let o=[{id:"hello",label:"Hello, Express",labelKey:"express_example_hello",main:"server.js",start:"/api/hello?name=Ada",files:{"server.js":`import express from 'express';
+
+const app = express();
+
+app.get('/', (req, res) => {
+    res.send('<h1>Hello from Express</h1><p>Send GET /api/hello?name=Ada</p>');
+});
+
+app.get('/api/hello', (req, res) => {
+    const name = req.query.name || 'world';
+    res.json({ message: \`Hello, \${name}!\` });
+});
+
+app.get('/api/users/:id', (req, res) => {
+    const id = Number(req.params.id);
+    if (!Number.isInteger(id)) {
+        return res.status(400).json({ error: 'id must be a number' });
+    }
+    res.json({ id, name: \`User \${id}\` });
+});
+
+app.listen(3000, () => {
+    console.log('Server running on port 3000');
+});
+`}},{id:"todos",label:"To-do REST API",labelKey:"express_example_todos",main:"server.js",start:"/todos",files:{"server.js":`import express from 'express';
+import todos from './routes/todos.js';
+
+const app = express();
+app.use(express.json());
+
+app.get('/', (req, res) => {
+    res.json({
+        routes: ['GET /todos', 'POST /todos', 'PATCH /todos/:id', 'DELETE /todos/:id'],
+    });
+});
+
+app.use('/todos', todos);
+
+app.listen(3000, () => {
+    console.log('Todo API on port 3000');
+});
+`,"routes/todos.js":`import { Router } from 'express';
+
+const router = Router();
+let nextId = 3;
+const todos = [
+    { id: 1, title: 'Learn Express', done: true },
+    { id: 2, title: 'Build an API', done: false },
+];
+
+// GET /todos?done=false lists the open ones.
+router.get('/', (req, res) => {
+    const { done } = req.query;
+    if (done === undefined) return res.json(todos);
+    res.json(todos.filter((t) => String(t.done) === done));
+});
+
+router.post('/', (req, res) => {
+    const title = req.body?.title?.trim();
+    if (!title) {
+        return res.status(400).json({ error: 'title is required' });
+    }
+    const todo = { id: nextId++, title, done: false };
+    todos.push(todo);
+    res.status(201).json(todo);
+});
+
+router.patch('/:id', (req, res) => {
+    const todo = todos.find((t) => t.id === Number(req.params.id));
+    if (!todo) return res.status(404).json({ error: 'No such todo' });
+    if (typeof req.body?.done === 'boolean') todo.done = req.body.done;
+    if (typeof req.body?.title === 'string') todo.title = req.body.title;
+    res.json(todo);
+});
+
+router.delete('/:id', (req, res) => {
+    const index = todos.findIndex((t) => t.id === Number(req.params.id));
+    if (index === -1) return res.status(404).json({ error: 'No such todo' });
+    todos.splice(index, 1);
+    res.status(204).end();
+});
+
+export default router;
+`}},{id:"middleware",label:"Middleware and errors",labelKey:"express_example_middleware",main:"server.js",start:"/admin/stats",files:{"server.js":`import express from 'express';
+
+const app = express();
+
+// Runs for every request, before any route.
+app.use((req, res, next) => {
+    console.log(\`\${req.method} \${req.url}\`);
+    next();
+});
+
+// A guard for the admin routes only.
+function requireKey(req, res, next) {
+    if (req.get('x-api-key') !== 'secret') {
+        return res.status(401).json({ error: 'Send the header X-Api-Key: secret' });
+    }
+    next();
+}
+
+app.get('/', (req, res) => {
+    res.json({ try: ['/admin/stats', '/boom', '/nowhere'] });
+});
+
+app.get('/admin/stats', requireKey, (req, res) => {
+    res.json({ users: 42, plan: 'free' });
+});
+
+app.get('/boom', () => {
+    throw new Error('Something broke');
+});
+
+// No route matched.
+app.use((req, res) => {
+    res.status(404).json({ error: \`Nothing at \${req.path}\` });
+});
+
+// Four arguments make this the error handler.
+app.use((err, req, res, next) => {
+    console.error(err.message);
+    res.status(500).json({ error: err.message });
+});
+
+app.listen(3000);
+`}},{id:"mongodb",label:"Books API with MongoDB",labelKey:"express_example_mongodb",main:"server.js",start:"/books",files:{"server.js":`import express from 'express';
+import { MongoClient, ObjectId } from 'mongodb';
+
+// An in-memory MongoDB: it starts empty on every Run.
+const client = new MongoClient('mongodb://localhost:27017');
+const books = client.db('library').collection('books');
+
+await books.insertMany([
+    { title: 'Dune', author: 'Frank Herbert', year: 1965, rating: 5 },
+    { title: 'Neuromancer', author: 'William Gibson', year: 1984, rating: 4 },
+    { title: 'The Hobbit', author: 'J. R. R. Tolkien', year: 1937, rating: 5 },
+]);
+
+const app = express();
+app.use(express.json());
+
+// GET /books?minRating=5
+app.get('/books', async (req, res) => {
+    const filter = {};
+    if (req.query.minRating) {
+        filter.rating = { $gte: Number(req.query.minRating) };
+    }
+    res.json(await books.find(filter).sort({ year: 1 }).toArray());
+});
+
+app.get('/books/:id', async (req, res) => {
+    if (!ObjectId.isValid(req.params.id)) {
+        return res.status(400).json({ error: 'Not a valid id' });
+    }
+    const book = await books.findOne({ _id: new ObjectId(req.params.id) });
+    if (!book) return res.status(404).json({ error: 'No such book' });
+    res.json(book);
+});
+
+app.post('/books', async (req, res) => {
+    const { title, author, year } = req.body ?? {};
+    if (!title || !author) {
+        return res.status(400).json({ error: 'title and author are required' });
+    }
+    const book = { title, author, year, rating: null };
+    const { insertedId } = await books.insertOne(book);
+    res.status(201).json({ ...book, _id: insertedId });
+});
+
+// Average rating per author.
+app.get('/authors', async (req, res) => {
+    const rows = await books
+        .aggregate([
+            {
+                $group: {
+                    _id: '$author',
+                    books: { $sum: 1 },
+                    rating: { $avg: '$rating' },
+                },
+            },
+            { $sort: { _id: 1 } },
+        ])
+        .toArray();
+    res.json(rows);
+});
+
+app.listen(3000);
+`}},{id:"guestbook",label:"Guestbook page with a form",labelKey:"express_example_guestbook",main:"server.js",start:"/",files:{"server.js":`import express from 'express';
+
+const app = express();
+app.use(express.urlencoded({ extended: false }));
+
+const entries = [{ name: 'Ada', message: 'Hello from 1843' }];
+
+const escape = (text) =>
+    String(text).replace(/[&<>"']/g, (c) => \`&#\${c.charCodeAt(0)};\`);
+
+function page() {
+    const items = entries
+        .map((e) => \`<li><b>\${escape(e.name)}</b>: \${escape(e.message)}</li>\`)
+        .join('');
+    return \`<!doctype html>
+<html>
+<head>
+  <style>
+    body { font-family: sans-serif; max-width: 30rem; margin: 2rem auto; }
+    input, button { font: inherit; padding: 0.4rem; margin: 0.2rem 0; }
+  </style>
+</head>
+<body>
+  <h1>Guestbook</h1>
+  <ul>\${items}</ul>
+  <form method="POST" action="/sign">
+    <input name="name" placeholder="Your name" required>
+    <input name="message" placeholder="Say hello" required>
+    <button>Sign</button>
+  </form>
+</body>
+</html>\`;
+}
+
+app.get('/', (req, res) => {
+    res.send(page());
+});
+
+app.post('/sign', (req, res) => {
+    const { name, message } = req.body;
+    if (name && message) entries.push({ name, message });
+    res.send(page());
+});
+
+app.listen(3000);
+`}}],a=e=>o.find(n=>n.id===e)??o[0],r=o[0]},65533:(e,n,t)=>{t.d(n,{K3:()=>a,Lx:()=>r,gl:()=>l,rv:()=>i,wQ:()=>s});var o=t(84925);let a=`-- The world your game starts in. build() makes the parts, and your script
+-- is placed in ServerScriptService. Change anything here, then press Play.
+return {
+	script = "GameScript",
+	build = function()
+		baseplate()
+		spawnPad(Vector3.new(0, 0.5, 18))
+		part({ Name = "Lava", Position = Vector3.new(0, 0.1, 2), Size = Vector3.new(20, 1, 3), Color = Color3.fromRGB(255, 89, 34), Material = "Neon" })
+		part({ Name = "Finish", Position = Vector3.new(0, 0.5, -10), Size = Vector3.new(8, 1, 6), Color = Color3.fromRGB(245, 205, 48) })
+		return game:GetService("ServerScriptService")
+	end,
+	tests = {},
+}
+`,r=`-- Your game's script. It runs once, when the game starts.
+-- Press Play, then walk with W A S D and jump with Space.
+local Players = game:GetService("Players")
+
+-- Every player gets a Coins counter on the leaderboard
+Players.PlayerAdded:Connect(function(player)
+	local leaderstats = Instance.new("Folder")
+	leaderstats.Name = "leaderstats"
+	leaderstats.Parent = player
+
+	local coins = Instance.new("IntValue")
+	coins.Name = "Coins"
+	coins.Parent = leaderstats
+end)
+
+-- The lava is deadly: jump over it
+workspace.Lava.Touched:Connect(function(hit)
+	local humanoid = hit.Parent:FindFirstChild("Humanoid")
+	if humanoid then
+		humanoid.Health = 0
+	end
+end)
+
+-- Reaching the finish gives a coin
+local collecting = {}
+workspace.Finish.Touched:Connect(function(hit)
+	local player = Players:GetPlayerFromCharacter(hit.Parent)
+	if player and not collecting[player] then
+		collecting[player] = true
+		player.leaderstats.Coins.Value += 1
+		print(player.Name .. " reached the finish!")
+		task.wait(2)
+		collecting[player] = nil
+	end
+end)
+`,i="script.luau",l="world.luau";function s(e){let n=Array.isArray(e)?e:[],t=n.find(e=>e.path===l),r=n.find(e=>e.main&&e.path!==l)||n.find(e=>e.path===i)||n.find(e=>e.path!==l&&!(0,o.DK)(e.path)&&/\.luau?$/.test(e.path));return{world:t?.payload||a,code:(0,o.Lb)(n.map(e=>({...e,main:e===r})),{exclude:[l]})}}},78527:(e,n,t)=>{t.d(n,{Um:()=>r,Vo:()=>a,L3:()=>m,OL:()=>d,gH:()=>c,hI:()=>p,Fl:()=>s});let o=JSON.parse('{"Hi":{"version":"452c4031cfbd8c460b468526bad7b4ad5cc688cf6745568686901578a3b09854","engineWasm":"73cc27ec2ba049884162cf9165aaa9629671471b96f56403cb4e781a066b0ead"},"EV":{"Ae":"/unity/demos/demos.json","sc":"e8ec0635897a7f2a0f3cec1d7dc2ae3f3303225a89fda5132262381e992982b1"},"nO":[{"id":"coin-rush","scene":"object \\"Main Camera\\" pos=0,15,-13 rot=52,0,0 tag=MainCamera\\n  camera background=0.55,0.75,0.95\\nobject Ground primitive=Plane scale=2,1,2 color=0.35,0.6,0.35\\nobject WallN primitive=Cube pos=0,0.5,10.25 scale=21,1,0.5 color=0.6,0.6,0.65\\nobject WallS primitive=Cube pos=0,0.5,-10.25 scale=21,1,0.5 color=0.6,0.6,0.65\\nobject WallE primitive=Cube pos=10.25,0.5,0 scale=0.5,1,20 color=0.6,0.6,0.65\\nobject WallW primitive=Cube pos=-10.25,0.5,0 scale=0.5,1,20 color=0.6,0.6,0.65\\nobject Ball primitive=Sphere pos=0,0.5,0 color=0.2,0.45,1\\n  rigidbody damping=0.5\\n  script Ball scoreText=@ScoreText\\nobject Coin1 primitive=Cylinder pos=5,0.5,0 rot=90,0,0 scale=0.8,0.05,0.8 color=1,0.8,0.1\\n  collider sphere trigger radius=0.5\\n  script Coin\\nobject Coin2 primitive=Cylinder pos=-5,0.5,3 rot=90,0,0 scale=0.8,0.05,0.8 color=1,0.8,0.1\\n  collider sphere trigger radius=0.5\\n  script Coin\\nobject Coin3 primitive=Cylinder pos=2,0.5,-6 rot=90,0,0 scale=0.8,0.05,0.8 color=1,0.8,0.1\\n  collider sphere trigger radius=0.5\\n  script Coin\\nobject HUD\\n  canvas\\nobject ScoreText parent=HUD\\n  rect anchor=top-right pos=-30,-24 size=600,90\\n  text \\"Coins: 0\\" size=64 color=1,1,1 align=TopRight\\n","files":[{"name":"Ball.cs","source":"using UnityEngine;\\nusing TMPro;\\n\\npublic class Ball : MonoBehaviour\\n{\\n    public float force = 12f;\\n    public float jumpForce = 5f;\\n    public TMP_Text scoreText;\\n\\n    private Rigidbody rb;\\n    private int coins;\\n\\n    void Start()\\n    {\\n        rb = GetComponent<Rigidbody>();\\n        ShowScore();\\n    }\\n\\n    void Update()\\n    {\\n        bool onGround = transform.position.y < 0.55f;\\n        if (Input.GetKeyDown(KeyCode.Space) && onGround)\\n        {\\n            rb.AddForce(Vector3.up * jumpForce, ForceMode.Impulse);\\n        }\\n    }\\n\\n    void FixedUpdate()\\n    {\\n        float x = Input.GetAxis(\\"Horizontal\\");\\n        float z = Input.GetAxis(\\"Vertical\\");\\n        rb.AddForce(new Vector3(x, 0f, z) * force);\\n    }\\n\\n    public void AddCoin()\\n    {\\n        coins++;\\n        ShowScore();\\n    }\\n\\n    void ShowScore()\\n    {\\n        scoreText.text = \\"Coins: \\" + coins;\\n    }\\n}\\n"},{"name":"Coin.cs","source":"using UnityEngine;\\n\\npublic class Coin : MonoBehaviour\\n{\\n    public float spinSpeed = 180f;\\n\\n    void Update()\\n    {\\n        transform.Rotate(0f, spinSpeed * Time.deltaTime, 0f, Space.World);\\n    }\\n\\n    void OnTriggerEnter(Collider other)\\n    {\\n        if (other.TryGetComponent(out Ball ball))\\n        {\\n            ball.AddCoin();\\n            float x = Random.Range(-8f, 8f);\\n            float z = Random.Range(-8f, 8f);\\n            transform.position = new Vector3(x, 0.5f, z);\\n        }\\n    }\\n}\\n"}],"tunables":[{"script":"Ball","field":"force","min":4,"max":30,"step":1,"type":"float","default":12},{"script":"Ball","field":"jumpForce","min":0,"max":12,"step":0.5,"type":"float","default":5},{"script":"Coin","field":"spinSpeed","min":0,"max":720,"step":30,"type":"float","default":180}]},{"id":"platformer","scene":"object Start primitive=Cube pos=0,-0.5,0 scale=5,1,5 color=0.45,0.7,0.4\\nobject Step1 primitive=Cube pos=6,-0.5,0 scale=3,1,3 color=0.8,0.7,0.5\\nobject Step2 primitive=Cube pos=11,0.5,0 scale=3,1,3 color=0.8,0.7,0.5\\nobject Step3 primitive=Cube pos=16,1.5,1.5 scale=3,1,3 color=0.8,0.7,0.5\\nobject Step4 primitive=Cube pos=21,0.5,-1 scale=3,1,3 color=0.8,0.7,0.5\\nobject Goal primitive=Cube pos=27,1.5,0 scale=5,1,5 color=0.45,0.7,0.4\\nobject Flag primitive=Cube pos=28.5,3,0 scale=0.2,2,0.2 color=1,1,1\\nobject Banner primitive=Cube pos=28.9,3.6,0 scale=0.8,0.5,0.1 color=0.95,0.3,0.3\\nobject Gem1 primitive=Cube pos=6,1,0 rot=45,0,45 scale=0.4,0.4,0.4 color=0.3,0.9,1\\n  collider box trigger size=2,2,2\\n  script Gem\\nobject Gem2 primitive=Cube pos=11,2,0 rot=45,0,45 scale=0.4,0.4,0.4 color=0.3,0.9,1\\n  collider box trigger size=2,2,2\\n  script Gem\\nobject Gem3 primitive=Cube pos=16,3,1.5 rot=45,0,45 scale=0.4,0.4,0.4 color=0.3,0.9,1\\n  collider box trigger size=2,2,2\\n  script Gem\\nobject Gem4 primitive=Cube pos=21,2,-1 rot=45,0,45 scale=0.4,0.4,0.4 color=0.3,0.9,1\\n  collider box trigger size=2,2,2\\n  script Gem\\nobject Gem5 primitive=Cube pos=27,3,0 rot=45,0,45 scale=0.4,0.4,0.4 color=0.3,0.9,1\\n  collider box trigger size=2,2,2\\n  script Gem\\nobject Player primitive=Capsule pos=0,1.1,0 color=0.95,0.55,0.2\\n  controller\\n  script Player gemText=@GemText\\nobject \\"Main Camera\\" pos=0,5,-10 rot=20,0,0 tag=MainCamera parent=Player\\n  camera background=0.55,0.75,0.95\\nobject HUD\\n  canvas\\nobject GemText parent=HUD\\n  rect anchor=top-right pos=-30,-24 size=600,90\\n  text \\"Gems: 0\\" size=64 color=1,1,1 align=TopRight\\n","files":[{"name":"Player.cs","source":"using UnityEngine;\\nusing TMPro;\\n\\npublic class Player : MonoBehaviour\\n{\\n    public float speed = 6f;\\n    public float jumpHeight = 2f;\\n    public float gravity = -20f;\\n    public TMP_Text gemText;\\n\\n    private CharacterController controller;\\n    private Vector3 start;\\n    private float fallSpeed;\\n    private int gems;\\n\\n    void Start()\\n    {\\n        controller = GetComponent<CharacterController>();\\n        start = transform.position;\\n        gemText.text = \\"Gems: 0\\";\\n    }\\n\\n    void Update()\\n    {\\n        if (controller.isGrounded && fallSpeed < 0f) fallSpeed = -2f;\\n        if (Input.GetButtonDown(\\"Jump\\") && controller.isGrounded)\\n        {\\n            fallSpeed = Mathf.Sqrt(jumpHeight * -2f * gravity);\\n        }\\n        fallSpeed += gravity * Time.deltaTime;\\n\\n        Vector3 move = new Vector3(Input.GetAxis(\\"Horizontal\\"), 0f, Input.GetAxis(\\"Vertical\\")) * speed;\\n        move.y = fallSpeed;\\n        controller.Move(move * Time.deltaTime);\\n\\n        if (transform.position.y < -6f)\\n        {\\n            controller.enabled = false;\\n            transform.position = start;\\n            controller.enabled = true;\\n            fallSpeed = 0f;\\n        }\\n    }\\n\\n    public void AddGem()\\n    {\\n        gems++;\\n        gemText.text = \\"Gems: \\" + gems;\\n    }\\n}\\n"},{"name":"Gem.cs","source":"using UnityEngine;\\n\\npublic class Gem : MonoBehaviour\\n{\\n    void Update()\\n    {\\n        transform.Rotate(0f, 90f * Time.deltaTime, 0f, Space.World);\\n    }\\n\\n    void OnTriggerEnter(Collider other)\\n    {\\n        if (other.TryGetComponent(out Player player))\\n        {\\n            player.AddGem();\\n            Destroy(gameObject);\\n        }\\n    }\\n}\\n"}],"tunables":[{"script":"Player","field":"speed","min":2,"max":14,"step":0.5,"type":"float","default":6},{"script":"Player","field":"jumpHeight","min":0.5,"max":5,"step":0.25,"type":"float","default":2},{"script":"Player","field":"gravity","min":-40,"max":-4,"step":1,"type":"float","default":-20}]},{"id":"brick-breaker","scene":"tags Paddle, Ball\\nmaterial Bouncy bounciness=1 friction=0 bounceCombine=Maximum frictionCombine=Minimum\\nobject \\"Main Camera\\" pos=0,-0.5,-24 tag=MainCamera\\n  camera fov=50 background=0.04,0.05,0.1\\nobject \\"Directional Light\\" rot=25,-15,0\\n  light type=directional\\nobject Backdrop primitive=Cube pos=0,-0.75,1.5 scale=16,18.5,1 color=0.09,0.11,0.2\\nobject LeftWall primitive=Cube pos=-8.5,-0.75,0 scale=1,18.5,1 color=0.42,0.47,0.62\\nobject RightWall primitive=Cube pos=8.5,-0.75,0 scale=1,18.5,1 color=0.42,0.47,0.62\\nobject TopWall primitive=Cube pos=0,8,0 scale=18,1,1 color=0.42,0.47,0.62\\nobject Paddle primitive=Cube pos=0,-6,0 scale=2.5,0.4,1 color=0.92,0.94,1 tag=Paddle\\n  rigidbody kinematic\\n  script Paddle\\nobject Ball primitive=Sphere pos=0,-5.5,0 scale=0.5,0.5,0.5 color=1,0.85,0.3 tag=Ball\\n  rigidbody gravity=false constraints=FreezePositionZ,FreezeRotation\\n  collider sphere material=Bouncy\\n  script Ball paddle=@Paddle\\nobject Wall\\n  script BrickWall brickPrefab=@Brick\\nprefab Brick primitive=Cube scale=1.6,0.6,1 color=0.3,0.75,1\\n  script Brick\\n","files":[{"name":"Ball.cs","source":"using UnityEngine;\\n\\npublic class Ball : MonoBehaviour\\n{\\n    public float speed = 9f;\\n    public Transform paddle;\\n\\n    private Rigidbody rb;\\n    private bool launched;\\n\\n    void Start()\\n    {\\n        rb = GetComponent<Rigidbody>();\\n    }\\n\\n    void Update()\\n    {\\n        if (launched && transform.position.y < -8f) launched = false;\\n        if (launched) return;\\n\\n        rb.linearVelocity = Vector3.zero;\\n        transform.position = paddle.position + Vector3.up * 0.5f;\\n        if (Input.GetKeyDown(KeyCode.Space))\\n        {\\n            launched = true;\\n            rb.linearVelocity = new Vector3(0.4f, 1f, 0f).normalized * speed;\\n        }\\n    }\\n\\n    void FixedUpdate()\\n    {\\n        if (launched) rb.linearVelocity = rb.linearVelocity.normalized * speed;\\n    }\\n\\n    void OnCollisionEnter(Collision collision)\\n    {\\n        if (!collision.gameObject.CompareTag(\\"Paddle\\")) return;\\n        float offset = transform.position.x - paddle.position.x;\\n        float x = Mathf.Clamp(offset / (paddle.localScale.x / 2f), -1f, 1f);\\n        rb.linearVelocity = new Vector3(x, 1f, 0f).normalized * speed;\\n    }\\n}\\n"},{"name":"Paddle.cs","source":"using UnityEngine;\\n\\npublic class Paddle : MonoBehaviour\\n{\\n    public float speed = 14f;\\n    public float wallX = 8f;\\n\\n    private Rigidbody rb;\\n\\n    void Start()\\n    {\\n        rb = GetComponent<Rigidbody>();\\n    }\\n\\n    void FixedUpdate()\\n    {\\n        float input = Input.GetAxisRaw(\\"Horizontal\\");\\n        Vector3 target = rb.position + Vector3.right * input * speed * Time.fixedDeltaTime;\\n        float halfWidth = transform.localScale.x / 2f;\\n        target.x = Mathf.Clamp(target.x, -wallX + halfWidth, wallX - halfWidth);\\n        rb.MovePosition(target);\\n    }\\n}\\n"},{"name":"BrickWall.cs","source":"using UnityEngine;\\n\\npublic class BrickWall : MonoBehaviour\\n{\\n    public GameObject brickPrefab;\\n    public int rows = 4;\\n    public int columns = 8;\\n\\n    void Start()\\n    {\\n        float left = -(columns - 1) * 1.8f / 2f;\\n        for (int row = 0; row < rows; row++)\\n        {\\n            Color color = Color.Lerp(new Color(1f, 0.4f, 0.4f), new Color(0.3f, 0.75f, 1f), row / 6f);\\n            for (int col = 0; col < columns; col++)\\n            {\\n                Vector3 pos = new Vector3(left + col * 1.8f, 6.5f - row * 0.8f, 0f);\\n                GameObject brick = Instantiate(brickPrefab, pos, Quaternion.identity, transform);\\n                brick.GetComponent<Renderer>().material.color = color;\\n            }\\n        }\\n    }\\n}\\n"},{"name":"Brick.cs","source":"using UnityEngine;\\n\\npublic class Brick : MonoBehaviour\\n{\\n    void OnCollisionEnter(Collision collision)\\n    {\\n        if (collision.gameObject.CompareTag(\\"Ball\\"))\\n        {\\n            Destroy(gameObject);\\n        }\\n    }\\n}\\n"}],"tunables":[{"script":"Ball","field":"speed","min":4,"max":20,"step":1,"type":"float","default":9},{"script":"Paddle","field":"speed","min":6,"max":30,"step":1,"type":"float","default":14},{"script":"BrickWall","field":"rows","min":1,"max":7,"step":1,"type":"int","default":4}]}]}'),a=o.nO,r=`${o.EV.Ae}?v=${o.EV.sc.slice(0,12)}`;o.Hi;let i=e=>RegExp(`^(\\s*public\\s+(float|int)\\s+${e.replace(/[.*+?^${}()|[\]\\]/g,"\\$&")}\\s*=\\s*)(-?\\d+(?:\\.\\d+)?)(f?)(\\s*;)`,"m"),l=e=>String(Number(Number(e).toFixed(2))),s=e=>String(e).replace(/\.cs$/,"");function d(e,n,t){let o=s(e.name),a=e.source;for(let e of n){if(e.script!==o)continue;let n=`${e.script}.${e.field}`;n in t&&(a=a.replace(i(e.field),(e,o,a,r,i,s)=>{var d;return`${o}${d=t[n],"int"===a?String(Math.round(d)):`${l(d)}f`}${s}`}))}return a}function p(e,n,t){return String(e??"").split("\n").map(e=>{let o=/^(\s*script\s+)(\S+)(.*)$/.exec(e);if(!o)return e;let[,a,r,i]=o,s=i.trim()?i.trim().split(/\s+/):[];for(let e of n){if(e.script!==r)continue;let n=`${e.script}.${e.field}`;if(n in t){var d;(s=s.filter(n=>!n.startsWith(`${e.field}=`))).push(`${e.field}=${(d=t[n],"int"===e.type?String(Math.round(d)):l(d))}`)}}return`${a}${r}${s.length?` ${s.join(" ")}`:""}`}).join("\n")}function c(e){return Object.fromEntries(e.tunables.map(e=>[`${e.script}.${e.field}`,e.default]))}function m(e,n){let t=Number(n);if(!Number.isFinite(t))return e.default;let o=Math.round((t-e.min)/e.step)*e.step+e.min,a=Math.min(e.max,Math.max(e.min,o));return"int"===e.type?Math.round(a):Number(a.toFixed(2))}},83212:(e,n,t)=>{t.d(n,{Pt:()=>c,Ry:()=>p,XB:()=>i,mM:()=>d,oW:()=>r,q9:()=>s});var o=t(6750);let a=[{id:"python",name:"Python"},{id:"javascript",name:"JavaScript"},{id:"java",name:"Java"},{id:"cpp",name:"C++"},{id:"typescript",name:"TypeScript"},{id:"c",name:"C"},{id:"csharp",name:"C#"},{id:"go",name:"Go"},{id:"ruby",name:"Ruby"},{id:"rust",name:"Rust"},{id:"php",name:"PHP"},{id:"dart",name:"Dart"},{id:"lua",name:"Lua"},{id:"gdscript",name:"GDScript"},{id:"luau",name:"Luau"},{id:"roblox",name:"Roblox"},{id:"plc",name:"PLC"},{id:"arduino",name:"Arduino"},{id:"swift",name:"Swift"},{id:"kotlin",name:"Kotlin"},{id:"html",name:"Web"},{id:"react",name:"React"},{id:"swiftui",name:"SwiftUI"},{id:"flutter",name:"Flutter"},{id:"postgresql",name:"PostgreSQL"},{id:"mysql",name:"MySQL"},{id:"sql",name:"SQL"},{id:"matplotlib",name:"Matplotlib"},{id:"pygame",name:"Pygame"},{id:"godot",name:"Godot"},{id:"unity",name:"Unity"},{id:"django",name:"Django"},{id:"express",name:"Express"},{id:"turtle",name:"Python Turtle"},{id:"excel",name:"Excel"},{id:"r",name:"R"},{id:"terminal",name:"Terminal"},{id:"git",name:"Git"},{id:"zero",name:"Zero"},{id:"solidity",name:"Solidity"},{id:"verilog",name:"Verilog"},{id:"assembly",name:"Assembly"},{id:"cobol",name:"COBOL",stagedHomeId:"cobol"}].filter(e=>!e.stagedHomeId||!o.j.has(e.stagedHomeId)),r=a.map(e=>e.id),i="python",l={go:"golang"},s=e=>l[e]||e,d=e=>{let n=Object.entries(l).find(([,n])=>n===e);return n?n[0]:e},p=e=>{let n=d(e);return a.find(e=>e.id===n)||null},c=new Set(["c","cobol","cpp","csharp","dart","flutter","gdscript","go","java","javascript","lua","luau","php","python","r","react","ruby","rust","verilog"])},83654:(e,n,t)=>{t.d(n,{I:()=>o,X:()=>a});let o=[{id:"platformer",label:"Platformer",labelKey:"godot_example_platformer",main:"player.gd",files:{"main.tscn":'[gd_scene format=3]\n\n[ext_resource type="Script" path="res://player.gd" id="1"]\n\n[sub_resource type="RectangleShape2D" id="hero_shape"]\nsize = Vector2(28, 40)\n\n[sub_resource type="RectangleShape2D" id="ground_shape"]\nsize = Vector2(640, 40)\n\n[sub_resource type="RectangleShape2D" id="ledge_shape"]\nsize = Vector2(140, 16)\n\n[node name="Main" type="Node2D"]\n\n[node name="Sky" type="ColorRect" parent="."]\noffset_right = 640.0\noffset_bottom = 360.0\nmouse_filter = 2\ncolor = Color(0.106, 0.122, 0.196, 1)\n\n[node name="Hills" type="Polygon2D" parent="."]\ncolor = Color(0.141, 0.169, 0.271, 1)\npolygon = PackedVector2Array(0, 320, 0, 250, 90, 205, 190, 245, 300, 190, 420, 240, 520, 200, 640, 235, 640, 320)\n\n[node name="Ground" type="StaticBody2D" parent="."]\nposition = Vector2(320, 340)\n\n[node name="Shape" type="CollisionShape2D" parent="Ground"]\nshape = SubResource("ground_shape")\n\n[node name="Look" type="ColorRect" parent="Ground"]\noffset_left = -320.0\noffset_top = -20.0\noffset_right = 320.0\noffset_bottom = 20.0\nmouse_filter = 2\ncolor = Color(0.165, 0.2, 0.306, 1)\n\n[node name="Grass" type="ColorRect" parent="Ground"]\noffset_left = -320.0\noffset_top = -20.0\noffset_right = 320.0\noffset_bottom = -14.0\nmouse_filter = 2\ncolor = Color(0.49, 0.95, 0.75, 1)\n\n[node name="Ledge" type="StaticBody2D" parent="."]\nposition = Vector2(470, 250)\n\n[node name="Shape" type="CollisionShape2D" parent="Ledge"]\nshape = SubResource("ledge_shape")\n\n[node name="Look" type="ColorRect" parent="Ledge"]\noffset_left = -70.0\noffset_top = -8.0\noffset_right = 70.0\noffset_bottom = 8.0\nmouse_filter = 2\ncolor = Color(0.75, 0.82, 0.95, 1)\n\n[node name="Ledge2" type="StaticBody2D" parent="."]\nposition = Vector2(250, 190)\n\n[node name="Shape" type="CollisionShape2D" parent="Ledge2"]\nshape = SubResource("ledge_shape")\n\n[node name="Look" type="ColorRect" parent="Ledge2"]\noffset_left = -70.0\noffset_top = -8.0\noffset_right = 70.0\noffset_bottom = 8.0\nmouse_filter = 2\ncolor = Color(0.75, 0.82, 0.95, 1)\n\n[node name="Player" type="CharacterBody2D" parent="."]\nposition = Vector2(100, 280)\nscript = ExtResource("1")\n\n[node name="Shape" type="CollisionShape2D" parent="Player"]\nshape = SubResource("hero_shape")\n\n[node name="Body" type="Polygon2D" parent="Player"]\ncolor = Color(0.369, 0.635, 1, 1)\npolygon = PackedVector2Array(-12, -20, 12, -20, 14, -18, 14, 20, -14, 20, -14, -18)\n\n[node name="Eye" type="ColorRect" parent="Player"]\noffset_left = 3.0\noffset_top = -12.0\noffset_right = 9.0\noffset_bottom = -6.0\nmouse_filter = 2\ncolor = Color(1, 1, 1, 1)\n\n[node name="Help" type="Label" parent="."]\noffset_left = 16.0\noffset_top = 12.0\noffset_right = 400.0\noffset_bottom = 40.0\nmouse_filter = 2\ntheme_override_colors/font_color = Color(0.75, 0.82, 0.95, 1)\ntext = "Arrows to run, Space to jump"\n',"player.gd":'extends CharacterBody2D\n\nconst SPEED = 240.0\nconst JUMP_VELOCITY = -460.0\nconst GRAVITY = 1200.0\n\n\nfunc _physics_process(delta):\n	# Fall when in the air.\n	if not is_on_floor():\n		velocity.y += GRAVITY * delta\n\n	# Jump only from the ground.\n	if Input.is_action_just_pressed("jump") and is_on_floor():\n		velocity.y = JUMP_VELOCITY\n\n	# Run left and right.\n	var direction = Input.get_axis("move_left", "move_right")\n	velocity.x = direction * SPEED\n	if direction != 0:\n		$Body.scale.x = sign(direction)\n		$Eye.position.x = 3 if direction > 0 else -9\n\n	move_and_slide()\n\n	# Fell off the world? Start again.\n	if position.y > 420:\n		position = Vector2(100, 280)\n		velocity = Vector2.ZERO\n'}},{id:"topdown",label:"Top down walker",labelKey:"godot_example_topdown",main:"player.gd",files:{"main.tscn":'[gd_scene format=3]\n\n[ext_resource type="Script" path="res://player.gd" id="1"]\n\n[sub_resource type="CircleShape2D" id="hero_shape"]\nradius = 14.0\n\n[sub_resource type="RectangleShape2D" id="wall_h"]\nsize = Vector2(640, 20)\n\n[sub_resource type="RectangleShape2D" id="wall_v"]\nsize = Vector2(20, 360)\n\n[sub_resource type="RectangleShape2D" id="block"]\nsize = Vector2(120, 40)\n\n[node name="Main" type="Node2D"]\n\n[node name="Floor" type="ColorRect" parent="."]\noffset_right = 640.0\noffset_bottom = 360.0\nmouse_filter = 2\ncolor = Color(0.106, 0.122, 0.196, 1)\n\n[node name="Walls" type="StaticBody2D" parent="."]\n\n[node name="Top" type="CollisionShape2D" parent="Walls"]\nposition = Vector2(320, 10)\nshape = SubResource("wall_h")\n\n[node name="Bottom" type="CollisionShape2D" parent="Walls"]\nposition = Vector2(320, 350)\nshape = SubResource("wall_h")\n\n[node name="Left" type="CollisionShape2D" parent="Walls"]\nposition = Vector2(10, 180)\nshape = SubResource("wall_v")\n\n[node name="Right" type="CollisionShape2D" parent="Walls"]\nposition = Vector2(630, 180)\nshape = SubResource("wall_v")\n\n[node name="Border" type="Line2D" parent="Walls"]\npoints = PackedVector2Array(10, 10, 630, 10, 630, 350, 10, 350, 10, 10)\nwidth = 20.0\ndefault_color = Color(0.165, 0.2, 0.306, 1)\n\n[node name="Block" type="StaticBody2D" parent="."]\nposition = Vector2(320, 180)\n\n[node name="Shape" type="CollisionShape2D" parent="Block"]\nshape = SubResource("block")\n\n[node name="Look" type="ColorRect" parent="Block"]\noffset_left = -60.0\noffset_top = -20.0\noffset_right = 60.0\noffset_bottom = 20.0\nmouse_filter = 2\ncolor = Color(0.75, 0.82, 0.95, 1)\n\n[node name="Player" type="CharacterBody2D" parent="."]\nposition = Vector2(120, 180)\nscript = ExtResource("1")\n\n[node name="Shape" type="CollisionShape2D" parent="Player"]\nshape = SubResource("hero_shape")\n\n[node name="Body" type="Polygon2D" parent="Player"]\ncolor = Color(1, 0.78, 0.34, 1)\npolygon = PackedVector2Array(14, 0, 10, 10, 0, 14, -10, 10, -14, 0, -10, -10, 0, -14, 10, -10)\n\n[node name="Nose" type="Polygon2D" parent="Player"]\ncolor = Color(0.106, 0.122, 0.196, 1)\npolygon = PackedVector2Array(14, 0, 4, -5, 4, 5)\n',"player.gd":'extends CharacterBody2D\n\n@export var speed = 220.0\n\n\nfunc _physics_process(_delta):\n	# Four directions at once; get_vector keeps diagonals the same speed.\n	var input = Input.get_vector("move_left", "move_right", "move_up", "move_down")\n	velocity = input * speed\n	if input != Vector2.ZERO:\n		rotation = input.angle()\n	move_and_slide()\n'}},{id:"coins",label:"Coin collector",labelKey:"godot_example_coins",main:"game.gd",files:{"game.gd":'extends Node2D\n\nconst SPEED = 240.0\nvar coins = 0\n\n\nfunc _ready():\n	# A signal: the coin tells us when a body walks into it.\n	$Coin.body_entered.connect(_on_coin_body_entered)\n\n\nfunc _physics_process(_delta):\n	var input = Input.get_vector("move_left", "move_right", "move_up", "move_down")\n	$Player.velocity = input * SPEED\n	$Player.move_and_slide()\n\n\nfunc _on_coin_body_entered(body):\n	if body.name != "Player":\n		return\n	coins += 1\n	$Score.text = "Coins: %d" % coins\n	# Move the coin somewhere new.\n	$Coin.position = Vector2(randf_range(40, 600), randf_range(60, 320))\n',"main.tscn":'[gd_scene format=3]\n\n[ext_resource type="Script" path="res://game.gd" id="1"]\n\n[sub_resource type="CircleShape2D" id="hero_shape"]\nradius = 14.0\n\n[sub_resource type="CircleShape2D" id="coin_shape"]\nradius = 10.0\n\n[node name="Main" type="Node2D"]\nscript = ExtResource("1")\n\n[node name="Floor" type="ColorRect" parent="."]\noffset_right = 640.0\noffset_bottom = 360.0\nmouse_filter = 2\ncolor = Color(0.106, 0.122, 0.196, 1)\n\n[node name="Player" type="CharacterBody2D" parent="."]\nposition = Vector2(320, 300)\n\n[node name="Shape" type="CollisionShape2D" parent="Player"]\nshape = SubResource("hero_shape")\n\n[node name="Body" type="Polygon2D" parent="Player"]\ncolor = Color(0.369, 0.635, 1, 1)\npolygon = PackedVector2Array(14, 0, 10, 10, 0, 14, -10, 10, -14, 0, -10, -10, 0, -14, 10, -10)\n\n[node name="Coin" type="Area2D" parent="."]\nposition = Vector2(120, 90)\n\n[node name="Shape" type="CollisionShape2D" parent="Coin"]\nshape = SubResource("coin_shape")\n\n[node name="Look" type="Polygon2D" parent="Coin"]\ncolor = Color(1, 0.78, 0.34, 1)\npolygon = PackedVector2Array(10, 0, 7, 7, 0, 10, -7, 7, -10, 0, -7, -7, 0, -10, 7, -7)\n\n[node name="Score" type="Label" parent="."]\noffset_left = 16.0\noffset_top = 12.0\noffset_right = 300.0\noffset_bottom = 40.0\nmouse_filter = 2\ntheme_override_colors/font_color = Color(1, 0.78, 0.34, 1)\ntheme_override_font_sizes/font_size = 22\ntext = "Coins: 0"\n'}},{id:"bounce",label:"Bouncing balls",labelKey:"godot_example_bounce",main:"balls.gd",files:{"balls.gd":'extends Node2D\n\nvar colors = [\n	Color(1, 0.78, 0.34),\n	Color(0.49, 0.95, 0.75),\n	Color(1, 0.42, 0.42),\n	Color(0.369, 0.635, 1),\n]\n\n\nfunc _ready():\n	for i in 5:\n		drop(Vector2(80 + i * 120, 40))\n\n\nfunc _unhandled_input(event):\n	if event.is_action_pressed("jump"):\n		drop(Vector2(randf_range(60, 580), 30))\n\n\n# Builds a ball in code: a RigidBody2D the physics engine moves.\nfunc drop(at):\n	var ball = RigidBody2D.new()\n	ball.position = at\n	var material = PhysicsMaterial.new()\n	material.bounce = 0.7\n	ball.physics_material_override = material\n\n	var shape = CollisionShape2D.new()\n	shape.shape = CircleShape2D.new()\n	shape.shape.radius = 16\n	ball.add_child(shape)\n\n	var look = Polygon2D.new()\n	var points = PackedVector2Array()\n	for i in 16:\n		points.append(Vector2.from_angle(i * TAU / 16) * 16)\n	look.polygon = points\n	look.color = colors.pick_random()\n	ball.add_child(look)\n\n	add_child(ball)\n',"main.tscn":'[gd_scene format=3]\n\n[ext_resource type="Script" path="res://balls.gd" id="1"]\n\n[sub_resource type="RectangleShape2D" id="floor_shape"]\nsize = Vector2(640, 40)\n\n[sub_resource type="RectangleShape2D" id="wall_shape"]\nsize = Vector2(40, 400)\n\n[sub_resource type="PhysicsMaterial" id="bouncy"]\nbounce = 0.8\n\n[node name="Main" type="Node2D"]\nscript = ExtResource("1")\n\n[node name="Back" type="ColorRect" parent="."]\noffset_right = 640.0\noffset_bottom = 360.0\nmouse_filter = 2\ncolor = Color(0.106, 0.122, 0.196, 1)\n\n[node name="Box" type="StaticBody2D" parent="."]\nphysics_material_override = SubResource("bouncy")\n\n[node name="Floor" type="CollisionShape2D" parent="Box"]\nposition = Vector2(320, 360)\nshape = SubResource("floor_shape")\n\n[node name="Left" type="CollisionShape2D" parent="Box"]\nposition = Vector2(-20, 180)\nshape = SubResource("wall_shape")\n\n[node name="Right" type="CollisionShape2D" parent="Box"]\nposition = Vector2(660, 180)\nshape = SubResource("wall_shape")\n\n[node name="Help" type="Label" parent="."]\noffset_left = 16.0\noffset_top = 12.0\noffset_right = 400.0\noffset_bottom = 40.0\nmouse_filter = 2\ntheme_override_colors/font_color = Color(0.75, 0.82, 0.95, 1)\ntext = "Space drops a ball"\n'}},{id:"particles",label:"Fireworks",labelKey:"godot_example_particles",main:"fireworks.gd",files:{"fireworks.gd":'extends Node2D\n\nvar colors = [\n	Color(1, 0.78, 0.34),\n	Color(0.49, 0.95, 0.75),\n	Color(1, 0.42, 0.42),\n	Color(0.369, 0.635, 1),\n]\n\n\nfunc _ready():\n	launch()\n\n\nfunc _unhandled_input(event):\n	if event.is_action_pressed("jump"):\n		launch()\n\n\nfunc launch():\n	var burst = $Burst\n	burst.position = Vector2(randf_range(120, 520), randf_range(80, 200))\n	burst.color = colors.pick_random()\n	burst.restart()\n',"main.tscn":'[gd_scene format=3]\n\n[ext_resource type="Script" path="res://fireworks.gd" id="1"]\n\n[node name="Main" type="Node2D"]\nscript = ExtResource("1")\n\n[node name="Night" type="ColorRect" parent="."]\noffset_right = 640.0\noffset_bottom = 360.0\nmouse_filter = 2\ncolor = Color(0.067, 0.078, 0.137, 1)\n\n[node name="Burst" type="CPUParticles2D" parent="."]\nposition = Vector2(320, 150)\nemitting = false\namount = 90\nlifetime = 1.4\none_shot = true\nexplosiveness = 0.95\ndirection = Vector2(0, -1)\nspread = 180.0\ngravity = Vector2(0, 160)\ninitial_velocity_min = 120.0\ninitial_velocity_max = 260.0\nscale_amount_min = 3.0\nscale_amount_max = 5.0\ncolor = Color(1, 0.78, 0.34, 1)\n\n[node name="Help" type="Label" parent="."]\noffset_left = 16.0\noffset_top = 12.0\noffset_right = 400.0\noffset_bottom = 40.0\nmouse_filter = 2\ntheme_override_colors/font_color = Color(0.75, 0.82, 0.95, 1)\ntext = "Space for fireworks"\n'}}],a=e=>o.find(n=>n.id===e)??o[0]},84702:(e,n,t)=>{t.d(n,{BP:()=>p,QK:()=>d,m0:()=>s});let o=`#!/usr/bin/env python
+"""Django's command-line utility for administrative tasks."""
+import os
+import sys
+
+
+def main():
+    os.environ.setdefault("DJANGO_SETTINGS_MODULE", "mysite.settings")
+    from django.core.management import execute_from_command_line
+
+    execute_from_command_line(sys.argv)
+
+
+if __name__ == "__main__":
+    main()
+`,a=e=>`from pathlib import Path
+
+BASE_DIR = Path(__file__).resolve().parent.parent
+
+SECRET_KEY = "django-insecure-change-me"
+DEBUG = True
+ALLOWED_HOSTS = []
+
+INSTALLED_APPS = [
+    "django.contrib.admin",
+    "django.contrib.auth",
+    "django.contrib.contenttypes",
+    "django.contrib.sessions",
+    "django.contrib.messages",
+    "django.contrib.staticfiles",
+    "${e}",
+]
+
+MIDDLEWARE = [
+    "django.middleware.security.SecurityMiddleware",
+    "django.contrib.sessions.middleware.SessionMiddleware",
+    "django.middleware.common.CommonMiddleware",
+    "django.middleware.csrf.CsrfViewMiddleware",
+    "django.contrib.auth.middleware.AuthenticationMiddleware",
+    "django.contrib.messages.middleware.MessageMiddleware",
+    "django.middleware.clickjacking.XFrameOptionsMiddleware",
+]
+
+ROOT_URLCONF = "mysite.urls"
+
+TEMPLATES = [
+    {
+        "BACKEND": "django.template.backends.django.DjangoTemplates",
+        "DIRS": [],
+        "APP_DIRS": True,
+        "OPTIONS": {
+            "context_processors": [
+                "django.template.context_processors.request",
+                "django.contrib.auth.context_processors.auth",
+                "django.contrib.messages.context_processors.messages",
+            ],
+        },
+    },
+]
+
+DATABASES = {
+    "default": {
+        "ENGINE": "django.db.backends.sqlite3",
+        "NAME": BASE_DIR / "db.sqlite3",
+    }
+}
+
+LANGUAGE_CODE = "en-us"
+TIME_ZONE = "UTC"
+USE_I18N = True
+USE_TZ = True
+
+STATIC_URL = "static/"
+`,r=e=>`from django.contrib import admin
+from django.urls import include, path
+
+urlpatterns = [
+    path("admin/", admin.site.urls),
+    path("", include("${e}.urls")),
+]
+`,i=`body {
+    font-family: system-ui, sans-serif;
+    max-width: 640px;
+    margin: 32px auto;
+    padding: 0 16px;
+    color: #1f2328;
+}
+a {
+    color: #0b6bcb;
+}
+`,l=`from django.contrib.auth.models import User
+
+User.objects.create_superuser("admin", "admin@example.com", "coddy-admin")
+`,s=[{id:"hello",label:"Hello, Django",labelKey:"django_example_hello",main:"pages/views.py",start:"/",seed:"",files:{"manage.py":o,"mysite/settings.py":a("pages"),"mysite/urls.py":r("pages"),"pages/views.py":`from django.shortcuts import render
+
+
+def home(request):
+    drinks = ["Espresso", "Latte", "Cappuccino"]
+    return render(request, "pages/home.html", {"name": "Corner Caf\xe9", "drinks": drinks})
+
+
+def about(request):
+    return render(request, "pages/about.html")
+`,"pages/urls.py":`from django.urls import path
+
+from . import views
+
+urlpatterns = [
+    path("", views.home, name="home"),
+    path("about/", views.about, name="about"),
+]
+`,"pages/templates/pages/base.html":`{% load static %}
+<!doctype html>
+<html>
+<head>
+  <title>{% block title %}Corner Caf\xe9{% endblock %}</title>
+  <link rel="stylesheet" href="{% static 'pages/style.css' %}">
+</head>
+<body>
+  <nav><a href="{% url 'home' %}">Home</a> \xb7 <a href="{% url 'about' %}">About</a></nav>
+  {% block content %}{% endblock %}
+</body>
+</html>
+`,"pages/templates/pages/home.html":`{% extends "pages/base.html" %}
+{% block content %}
+<h1>Welcome to {{ name }}</h1>
+<ul>
+  {% for drink in drinks %}
+    <li>{{ drink }}</li>
+  {% endfor %}
+</ul>
+{% endblock %}
+`,"pages/templates/pages/about.html":`{% extends "pages/base.html" %}
+{% block title %}About{% endblock %}
+{% block content %}
+<h1>About</h1>
+<p>A small caf\xe9, served by Django.</p>
+{% endblock %}
+`,"pages/static/pages/style.css":i}},{id:"blog",label:"Blog with admin",labelKey:"django_example_blog",main:"blog/models.py",start:"/",seed:`${l}
+from blog.models import Post
+
+Post.objects.create(title="Hello, Django", body="My first post. Add more at /admin/.")
+`,files:{"manage.py":o,"mysite/settings.py":a("blog"),"mysite/urls.py":r("blog"),"blog/models.py":`from django.db import models
+
+
+class Post(models.Model):
+    title = models.CharField(max_length=200)
+    body = models.TextField()
+    published = models.DateTimeField(auto_now_add=True)
+
+    class Meta:
+        ordering = ["-published"]
+
+    def __str__(self):
+        return self.title
+`,"blog/admin.py":`from django.contrib import admin
+
+from .models import Post
+
+
+@admin.register(Post)
+class PostAdmin(admin.ModelAdmin):
+    list_display = ["title", "published"]
+    search_fields = ["title", "body"]
+`,"blog/views.py":`from django.shortcuts import get_object_or_404, render
+
+from .models import Post
+
+
+def post_list(request):
+    return render(request, "blog/post_list.html", {"posts": Post.objects.all()})
+
+
+def post_detail(request, pk):
+    post = get_object_or_404(Post, pk=pk)
+    return render(request, "blog/post_detail.html", {"post": post})
+`,"blog/urls.py":`from django.urls import path
+
+from . import views
+
+urlpatterns = [
+    path("", views.post_list, name="post_list"),
+    path("post/<int:pk>/", views.post_detail, name="post_detail"),
+]
+`,"blog/templates/blog/base.html":`{% load static %}
+<!doctype html>
+<html>
+<head>
+  <title>{% block title %}My blog{% endblock %}</title>
+  <link rel="stylesheet" href="{% static 'blog/style.css' %}">
+</head>
+<body>
+  <nav><a href="{% url 'post_list' %}">My blog</a> \xb7 <a href="/admin/">Admin</a></nav>
+  {% block content %}{% endblock %}
+</body>
+</html>
+`,"blog/templates/blog/post_list.html":`{% extends "blog/base.html" %}
+{% block content %}
+<h1>Posts</h1>
+<p>Log in to the admin as <code>admin</code>, password <code>coddy-admin</code>, to write more.</p>
+{% for post in posts %}
+  <h2><a href="{% url 'post_detail' post.pk %}">{{ post.title }}</a></h2>
+  <p>{{ post.published|date:"M j, Y" }}</p>
+{% empty %}
+  <p>No posts yet.</p>
+{% endfor %}
+{% endblock %}
+`,"blog/templates/blog/post_detail.html":`{% extends "blog/base.html" %}
+{% block title %}{{ post.title }}{% endblock %}
+{% block content %}
+<h1>{{ post.title }}</h1>
+<p>{{ post.body|linebreaksbr }}</p>
+{% endblock %}
+`,"blog/static/blog/style.css":i}},{id:"todo",label:"To-do list with a form",labelKey:"django_example_todo",main:"todos/views.py",start:"/",seed:`from todos.models import Todo
+
+Todo.objects.create(title="Learn Django views")
+Todo.objects.create(title="Write a form", done=True)
+`,files:{"manage.py":o,"mysite/settings.py":a("todos"),"mysite/urls.py":r("todos"),"todos/models.py":`from django.db import models
+
+
+class Todo(models.Model):
+    title = models.CharField(max_length=100)
+    done = models.BooleanField(default=False)
+
+    def __str__(self):
+        return self.title
+`,"todos/forms.py":`from django import forms
+
+from .models import Todo
+
+
+class TodoForm(forms.ModelForm):
+    class Meta:
+        model = Todo
+        fields = ["title"]
+`,"todos/views.py":`from django.shortcuts import get_object_or_404, redirect, render
+
+from .forms import TodoForm
+from .models import Todo
+
+
+def todo_list(request):
+    if request.method == "POST":
+        form = TodoForm(request.POST)
+        if form.is_valid():
+            form.save()
+            return redirect("todo_list")
+    else:
+        form = TodoForm()
+    todos = Todo.objects.order_by("done", "title")
+    return render(request, "todos/todo_list.html", {"todos": todos, "form": form})
+
+
+def toggle(request, pk):
+    todo = get_object_or_404(Todo, pk=pk)
+    if request.method == "POST":
+        todo.done = not todo.done
+        todo.save()
+    return redirect("todo_list")
+`,"todos/urls.py":`from django.urls import path
+
+from . import views
+
+urlpatterns = [
+    path("", views.todo_list, name="todo_list"),
+    path("<int:pk>/toggle/", views.toggle, name="toggle"),
+]
+`,"todos/templates/todos/todo_list.html":`<!doctype html>
+<html>
+<head><title>To-do</title></head>
+<body style="font-family: system-ui, sans-serif; max-width: 520px; margin: 32px auto">
+  <h1>To-do</h1>
+  <form method="post">
+    {% csrf_token %}
+    {{ form.title }}
+    <button type="submit">Add</button>
+    {{ form.title.errors }}
+  </form>
+  <ul>
+    {% for todo in todos %}
+      <li>
+        <form method="post" action="{% url 'toggle' todo.pk %}" style="display: inline">
+          {% csrf_token %}
+          <button type="submit">{% if todo.done %}Undo{% else %}Done{% endif %}</button>
+        </form>
+        {% if todo.done %}<s>{{ todo.title }}</s>{% else %}{{ todo.title }}{% endif %}
+      </li>
+    {% empty %}
+      <li>Nothing to do.</li>
+    {% endfor %}
+  </ul>
+</body>
+</html>
+`}},{id:"api",label:"JSON API",labelKey:"django_example_api",main:"tasks/views.py",start:"/",seed:`from tasks.models import Task
+
+Task.objects.create(title="Write the API")
+Task.objects.create(title="Call it from JavaScript", done=True)
+`,files:{"manage.py":o,"mysite/settings.py":a("tasks"),"mysite/urls.py":r("tasks"),"tasks/models.py":`from django.db import models
+
+
+class Task(models.Model):
+    title = models.CharField(max_length=100)
+    done = models.BooleanField(default=False)
+
+    def to_dict(self):
+        return {"id": self.pk, "title": self.title, "done": self.done}
+`,"tasks/views.py":`import json
+
+from django.http import JsonResponse
+from django.shortcuts import render
+from django.views.decorators.csrf import csrf_exempt
+
+from .models import Task
+
+
+@csrf_exempt
+def task_list(request):
+    if request.method == "POST":
+        data = json.loads(request.body or "{}")
+        title = str(data.get("title", "")).strip()
+        if not title:
+            return JsonResponse({"error": "title is required"}, status=400)
+        task = Task.objects.create(title=title)
+        return JsonResponse(task.to_dict(), status=201)
+    tasks = [t.to_dict() for t in Task.objects.order_by("pk")]
+    return JsonResponse(tasks, safe=False)
+
+
+def page(request):
+    return render(request, "tasks/page.html")
+`,"tasks/urls.py":`from django.urls import path
+
+from . import views
+
+urlpatterns = [
+    path("", views.page, name="page"),
+    path("api/tasks/", views.task_list, name="task_list"),
+]
+`,"tasks/templates/tasks/page.html":`<!doctype html>
+<html>
+<head><title>Tasks</title></head>
+<body style="font-family: system-ui, sans-serif; max-width: 520px; margin: 32px auto">
+  <h1>Tasks</h1>
+  <p>This page calls <a href="/api/tasks/">/api/tasks/</a> with fetch().</p>
+  <ul id="tasks"></ul>
+  <input id="title" placeholder="A new task">
+  <button id="add">Add</button>
+  <script>
+    async function load() {
+      const res = await fetch("/api/tasks/");
+      const tasks = await res.json();
+      document.getElementById("tasks").innerHTML = tasks
+        .map((t) => "<li>" + (t.done ? "✓ " : "") + t.title + "</li>")
+        .join("");
+    }
+    document.getElementById("add").onclick = async () => {
+      const input = document.getElementById("title");
+      await fetch("/api/tasks/", {
+        method: "POST",
+        headers: { "content-type": "application/json" },
+        body: JSON.stringify({ title: input.value }),
+      });
+      input.value = "";
+      load();
+    };
+    load();
+  </script>
+</body>
+</html>
+`}}],d=s[0],p=e=>s.find(n=>n.id===e)||s[0]},84925:(e,n,t)=>{t.d(n,{DK:()=>r,Lb:()=>i});var o=t(88220).Buffer;let a="u">typeof TextEncoder?new TextEncoder:null;function r(e){return/^[A-Za-z]+\/.+\.luau?$/.test(String(e??""))}function i(e,{exclude:n=[]}={}){let t=(Array.isArray(e)?e:[]).filter(e=>e&&!n.includes(e.path)),l=t.find(e=>e.main)??null,s=t.filter(e=>e!==l&&r(e.path));if(0===s.length)return l?.payload??"";let d=[];for(let e of(l&&d.push({path:"@main",source:l.payload}),s))d.push({path:e.path,source:e.payload});return d.map(({path:e,source:n})=>{let t=String(n??"");return`--@@ ${a?a.encode(t).length:o.byteLength(t,"utf8")} ${e}
+${t}`}).join("")}},93677:(e,n,t)=>{t.d(n,{Cu:()=>a,_P:()=>o});let o=[{id:"line",nameKey:"ml_example_line",code:'import numpy as np\nimport matplotlib.pyplot as plt\n\nx = np.linspace(0, 2 * np.pi, 200)\n\nplt.plot(x, np.sin(x), label="sin(x)")\nplt.plot(x, np.cos(x), label="cos(x)", linestyle="--")\nplt.title("Sine and cosine")\nplt.xlabel("x (radians)")\nplt.ylabel("y")\nplt.legend()\nplt.grid(alpha=0.3)\nplt.show()\n\nprint(f"{len(x)} points from 0 to {x[-1]:.2f}")\n'},{id:"scatter",nameKey:"ml_example_scatter",code:'import numpy as np\nimport matplotlib.pyplot as plt\n\nrng = np.random.default_rng(7)\ngroups = {"cats": (2, 3), "dogs": (5, 6), "birds": (7, 2)}\n\nfor name, center in groups.items():\n    x, y = rng.normal(center, 0.8, size=(60, 2)).T\n    plt.scatter(x, y, label=name, alpha=0.75)\n\nplt.title("Three groups of points")\nplt.xlabel("weight")\nplt.ylabel("height")\nplt.legend()\nplt.show()\n'},{id:"histogram",nameKey:"ml_example_histogram",code:'import numpy as np\nimport matplotlib.pyplot as plt\n\nrng = np.random.default_rng(42)\nheights = rng.normal(170, 8, 1000)\nmean = heights.mean()\n\nplt.hist(heights, bins=30, edgecolor="white")\nplt.axvline(mean, color="#e4572e", linestyle="--",\n            label=f"mean {mean:.1f} cm")\nplt.title("1,000 simulated heights")\nplt.xlabel("height (cm)")\nplt.ylabel("people")\nplt.legend()\nplt.show()\n\nprint(f"mean {mean:.1f} cm, std {heights.std():.1f} cm")\n'},{id:"kmeans",nameKey:"ml_example_kmeans",code:'import numpy as np\nimport matplotlib.pyplot as plt\nfrom sklearn.datasets import load_iris\nfrom sklearn.cluster import KMeans\n\n# petal length and width of 150 iris flowers\nX = load_iris().data[:, 2:4]\n\nmodel = KMeans(n_clusters=3, n_init=10, random_state=0)\nlabels = model.fit_predict(X)\ncenters = model.cluster_centers_\n\nplt.scatter(X[:, 0], X[:, 1], c=labels, s=30)\nplt.scatter(centers[:, 0], centers[:, 1], c="red",\n            marker="X", s=200, label="centers")\nplt.title("k-means finds 3 kinds of iris")\nplt.xlabel("petal length (cm)")\nplt.ylabel("petal width (cm)")\nplt.legend()\nplt.show()\n\nprint("Flowers per cluster:", np.bincount(labels))\n'},{id:"groupby",nameKey:"ml_example_groupby",code:'import pandas as pd\nimport matplotlib.pyplot as plt\n\nsales = pd.DataFrame({\n    "region": ["North", "South", "East", "West", "North",\n               "East", "South", "West", "North", "East"],\n    "revenue": [1200, 950, 1430, 800, 1600,\n                990, 1100, 1450, 700, 1500],\n})\n\ntotals = sales.groupby("region")["revenue"].sum()\ntotals = totals.sort_values()\nprint(totals)\n\ntotals.plot(kind="bar", color="#7c5cff", rot=0)\nplt.title("Revenue by region")\nplt.ylabel("revenue ($)")\nplt.tight_layout()\nplt.show()\n'}],a=o[0].code},94792:(e,n,t)=>{t.d(n,{In:()=>r,d0:()=>i,g:()=>a});let o=`import pygame
+
+pygame.init()
+screen = pygame.display.set_mode((480, 360))
+pygame.display.set_caption("Move the square")
+clock = pygame.time.Clock()
+font = pygame.font.Font(None, 28)
+
+x, y = 220, 160
+speed = 4
+running = True
+while running:
+    for event in pygame.event.get():
+        if event.type == pygame.QUIT:
+            running = False
+
+    keys = pygame.key.get_pressed()
+    if keys[pygame.K_LEFT]:
+        x -= speed
+    if keys[pygame.K_RIGHT]:
+        x += speed
+    if keys[pygame.K_UP]:
+        y -= speed
+    if keys[pygame.K_DOWN]:
+        y += speed
+    x = max(0, min(x, 480 - 40))
+    y = max(0, min(y, 360 - 40))
+
+    screen.fill((24, 28, 40))
+    pygame.draw.rect(screen, (255, 196, 0), (x, y, 40, 40))
+    label = font.render("Use the arrow keys", True, (230, 230, 230))
+    screen.blit(label, (10, 10))
+    pygame.display.flip()
+    clock.tick(60)
+
+pygame.quit()
+`,a=[{id:"square",labelKey:"pygame_example_square",label:"Move a square",code:o},{id:"coins",labelKey:"pygame_example_coins",label:"Collect coins",code:`import random
+import pygame
+
+pygame.init()
+screen = pygame.display.set_mode((480, 360))
+pygame.display.set_caption("Collect the coins")
+clock = pygame.time.Clock()
+
+# Images, a sound and a font from the assets pack
+player = pygame.image.load("assets/images/player.png").convert_alpha()
+coin_image = pygame.image.load("assets/images/coin.png").convert_alpha()
+sky = pygame.image.load("assets/backgrounds/sky.png").convert()
+grass = pygame.image.load("assets/images/grass.png").convert_alpha()
+coin_sound = pygame.mixer.Sound("assets/sounds/coin.ogg")
+font = pygame.font.Font("assets/fonts/pixel.ttf", 32)
+
+
+def random_spot():
+    return (random.randint(30, 450), random.randint(40, 270))
+
+
+player_rect = player.get_rect(midbottom=(240, 324))
+coins = [coin_image.get_rect(center=random_spot()) for _ in range(5)]
+score = 0
+facing_left = False
+
+running = True
+while running:
+    for event in pygame.event.get():
+        if event.type == pygame.QUIT:
+            running = False
+
+    keys = pygame.key.get_pressed()
+    if keys[pygame.K_LEFT]:
+        player_rect.x -= 4
+        facing_left = True
+    if keys[pygame.K_RIGHT]:
+        player_rect.x += 4
+        facing_left = False
+    if keys[pygame.K_UP]:
+        player_rect.y -= 4
+    if keys[pygame.K_DOWN]:
+        player_rect.y += 4
+    player_rect.clamp_ip(screen.get_rect())
+
+    for coin in coins:
+        if player_rect.colliderect(coin):
+            coin.center = random_spot()
+            score += 1
+            coin_sound.play()
+
+    for x in range(0, 480, 72):
+        for y in range(0, 360, 72):
+            screen.blit(sky, (x, y))
+    for x in range(0, 480, 36):
+        screen.blit(grass, (x, 324))
+    for coin in coins:
+        screen.blit(coin_image, coin)
+    screen.blit(pygame.transform.flip(player, facing_left, False), player_rect)
+    screen.blit(font.render(f"Coins: {score}", True, (40, 40, 60)), (10, 4))
+    pygame.display.flip()
+    clock.tick(60)
+
+pygame.quit()
+`},{id:"ball",labelKey:"pygame_example_ball",label:"Bouncing ball",code:`import pygame
+
+pygame.init()
+screen = pygame.display.set_mode((480, 360))
+pygame.display.set_caption("Bouncing ball")
+clock = pygame.time.Clock()
+
+ball = pygame.Rect(200, 120, 24, 24)
+vx, vy = 4, 3
+
+running = True
+while running:
+    for event in pygame.event.get():
+        if event.type == pygame.QUIT:
+            running = False
+
+    ball.x += vx
+    ball.y += vy
+    if ball.left <= 0 or ball.right >= 480:
+        vx = -vx
+    if ball.top <= 0 or ball.bottom >= 360:
+        vy = -vy
+
+    screen.fill((16, 20, 32))
+    pygame.draw.ellipse(screen, (90, 200, 255), ball)
+    pygame.display.flip()
+    clock.tick(60)
+
+pygame.quit()
+`},{id:"blocks",labelKey:"pygame_example_blocks",label:"Catch the blocks",code:`import random
+import pygame
+
+pygame.init()
+screen = pygame.display.set_mode((480, 360))
+pygame.display.set_caption("Catch the blocks")
+clock = pygame.time.Clock()
+font = pygame.font.Font(None, 30)
+
+paddle = pygame.Rect(200, 330, 80, 14)
+blocks = []
+score = 0
+lives = 3
+SPAWN = pygame.USEREVENT + 1
+pygame.time.set_timer(SPAWN, 700)
+
+running = True
+while running:
+    for event in pygame.event.get():
+        if event.type == pygame.QUIT:
+            running = False
+        elif event.type == SPAWN and lives > 0:
+            blocks.append(pygame.Rect(random.randint(0, 460), -20, 20, 20))
+        elif event.type == pygame.KEYDOWN and lives == 0:
+            if event.key == pygame.K_SPACE:
+                blocks, score, lives = [], 0, 3
+
+    keys = pygame.key.get_pressed()
+    if keys[pygame.K_LEFT]:
+        paddle.x -= 6
+    if keys[pygame.K_RIGHT]:
+        paddle.x += 6
+    paddle.clamp_ip(screen.get_rect())
+
+    if lives > 0:
+        for block in blocks[:]:
+            block.y += 4
+            if block.colliderect(paddle):
+                blocks.remove(block)
+                score += 1
+            elif block.top > 360:
+                blocks.remove(block)
+                lives -= 1
+
+    screen.fill((20, 24, 36))
+    for block in blocks:
+        pygame.draw.rect(screen, (255, 120, 90), block)
+    pygame.draw.rect(screen, (120, 220, 140), paddle)
+    text = font.render(f"Score: {score}   Lives: {lives}", True, (240, 240, 240))
+    screen.blit(text, (10, 10))
+    if lives == 0:
+        over = font.render("Game over. Press Space", True, (255, 220, 120))
+        screen.blit(over, over.get_rect(center=(240, 180)))
+    pygame.display.flip()
+    clock.tick(60)
+
+pygame.quit()
+`},{id:"snake",labelKey:"pygame_example_snake",label:"Snake",code:`import random
+import pygame
+
+CELL = 20
+COLS, ROWS = 24, 18
+
+
+def new_food(snake):
+    while True:
+        spot = (random.randrange(COLS), random.randrange(ROWS))
+        if spot not in snake:
+            return spot
+
+
+pygame.init()
+screen = pygame.display.set_mode((COLS * CELL, ROWS * CELL))
+pygame.display.set_caption("Snake")
+clock = pygame.time.Clock()
+font = pygame.font.Font(None, 30)
+
+snake = [(5, 9), (4, 9), (3, 9)]
+direction = (1, 0)
+food = new_food(snake)
+score = 0
+alive = True
+
+running = True
+while running:
+    for event in pygame.event.get():
+        if event.type == pygame.QUIT:
+            running = False
+        elif event.type == pygame.KEYDOWN:
+            turns = {
+                pygame.K_LEFT: (-1, 0),
+                pygame.K_RIGHT: (1, 0),
+                pygame.K_UP: (0, -1),
+                pygame.K_DOWN: (0, 1),
+            }
+            if event.key in turns and alive:
+                new = turns[event.key]
+                if new != (-direction[0], -direction[1]):
+                    direction = new
+            elif event.key == pygame.K_SPACE and not alive:
+                snake = [(5, 9), (4, 9), (3, 9)]
+                direction = (1, 0)
+                food = new_food(snake)
+                score, alive = 0, True
+
+    if alive:
+        hx, hy = snake[0]
+        head = (hx + direction[0], hy + direction[1])
+        out = not (0 <= head[0] < COLS and 0 <= head[1] < ROWS)
+        if out or head in snake:
+            alive = False
+        else:
+            snake.insert(0, head)
+            if head == food:
+                score += 1
+                food = new_food(snake)
+            else:
+                snake.pop()
+
+    screen.fill((18, 22, 30))
+    fx, fy = food
+    pygame.draw.rect(screen, (235, 80, 80), (fx * CELL, fy * CELL, CELL, CELL))
+    for i, (sx, sy) in enumerate(snake):
+        color = (180, 255, 160) if i == 0 else (120, 220, 120)
+        pygame.draw.rect(screen, color, (sx * CELL + 1, sy * CELL + 1, CELL - 2, CELL - 2))
+    screen.blit(font.render(f"Score: {score}", True, (240, 240, 240)), (8, 6))
+    if not alive:
+        over = font.render("Game over. Press Space", True, (255, 220, 120))
+        screen.blit(over, over.get_rect(center=screen.get_rect().center))
+    pygame.display.flip()
+    clock.tick(10)
+
+pygame.quit()
+`},{id:"pong",labelKey:"pygame_example_pong",label:"Pong",code:`import pygame
+
+pygame.init()
+W, H = 640, 400
+screen = pygame.display.set_mode((W, H))
+pygame.display.set_caption("Pong")
+clock = pygame.time.Clock()
+font = pygame.font.Font(None, 48)
+
+left = pygame.Rect(20, H // 2 - 40, 12, 80)
+right = pygame.Rect(W - 32, H // 2 - 40, 12, 80)
+ball = pygame.Rect(W // 2 - 8, H // 2 - 8, 16, 16)
+vx, vy = 5, 3
+score = [0, 0]
+
+running = True
+while running:
+    for event in pygame.event.get():
+        if event.type == pygame.QUIT:
+            running = False
+
+    keys = pygame.key.get_pressed()
+    if keys[pygame.K_w]:
+        left.y -= 6
+    if keys[pygame.K_s]:
+        left.y += 6
+    if keys[pygame.K_UP]:
+        right.y -= 6
+    if keys[pygame.K_DOWN]:
+        right.y += 6
+    left.clamp_ip(screen.get_rect())
+    right.clamp_ip(screen.get_rect())
+
+    ball.x += vx
+    ball.y += vy
+    if ball.top <= 0 or ball.bottom >= H:
+        vy = -vy
+    if ball.colliderect(left) and vx < 0:
+        vx = -vx
+    if ball.colliderect(right) and vx > 0:
+        vx = -vx
+    if ball.right < 0 or ball.left > W:
+        score[0 if ball.left > W else 1] += 1
+        ball.center = (W // 2, H // 2)
+        vx = -vx
+
+    screen.fill((12, 14, 22))
+    pygame.draw.aaline(screen, (60, 64, 80), (W // 2, 0), (W // 2, H))
+    pygame.draw.rect(screen, (240, 240, 240), left)
+    pygame.draw.rect(screen, (240, 240, 240), right)
+    pygame.draw.ellipse(screen, (255, 196, 0), ball)
+    text = font.render(f"{score[0]}   {score[1]}", True, (240, 240, 240))
+    screen.blit(text, text.get_rect(midtop=(W // 2, 12)))
+    pygame.display.flip()
+    clock.tick(60)
+
+pygame.quit()
+`},{id:"paint",labelKey:"pygame_example_paint",label:"Paint",code:`import pygame
+
+pygame.init()
+screen = pygame.display.set_mode((480, 360))
+pygame.display.set_caption("Paint")
+clock = pygame.time.Clock()
+font = pygame.font.Font(None, 24)
+
+canvas = pygame.Surface((480, 360))
+canvas.fill((250, 250, 250))
+colors = [(30, 30, 30), (230, 70, 70), (60, 160, 90), (60, 110, 230)]
+color = 0
+drawing = False
+
+running = True
+while running:
+    for event in pygame.event.get():
+        if event.type == pygame.QUIT:
+            running = False
+        elif event.type == pygame.MOUSEBUTTONDOWN:
+            drawing = True
+        elif event.type == pygame.MOUSEBUTTONUP:
+            drawing = False
+        elif event.type == pygame.KEYDOWN and event.key == pygame.K_SPACE:
+            color = (color + 1) % len(colors)
+        elif event.type == pygame.KEYDOWN and event.key == pygame.K_c:
+            canvas.fill((250, 250, 250))
+
+    if drawing:
+        pygame.draw.circle(canvas, colors[color], pygame.mouse.get_pos(), 6)
+
+    screen.blit(canvas, (0, 0))
+    help_text = "Drag to draw, Space: color, C: clear"
+    screen.blit(font.render(help_text, True, colors[color]), (10, 10))
+    pygame.display.flip()
+    clock.tick(60)
+
+pygame.quit()
+`}],r=o,i=e=>a.find(n=>n.id===e)??a[0]},99886:(e,n,t)=>{t.d(n,{b4:()=>a,gR:()=>i,gg:()=>r,nC:()=>o});let o=[{id:"counter",nameKey:"flutter_example_counter",name:"Counter with setState",code:"import 'package:flutter/material.dart';\n\nvoid main() => runApp(const CounterApp());\n\nclass CounterApp extends StatelessWidget {\n  const CounterApp({super.key});\n\n  @override\n  Widget build(BuildContext context) {\n    return MaterialApp(\n      debugShowCheckedModeBanner: false,\n      theme: ThemeData(colorSchemeSeed: Colors.indigo),\n      home: const CounterPage(),\n    );\n  }\n}\n\nclass CounterPage extends StatefulWidget {\n  const CounterPage({super.key});\n\n  @override\n  State<CounterPage> createState() => _CounterPageState();\n}\n\nclass _CounterPageState extends State<CounterPage> {\n  int _count = 0;\n\n  void _increment() {\n    setState(() => _count++);\n    print('Count is now $_count');\n  }\n\n  @override\n  Widget build(BuildContext context) {\n    return Scaffold(\n      appBar: AppBar(title: const Text('Hello, Flutter!')),\n      body: Center(\n        child: Column(\n          mainAxisSize: MainAxisSize.min,\n          children: [\n            const Text('You pressed the button'),\n            Text(\n              '$_count',\n              style: Theme.of(context).textTheme.displayLarge,\n            ),\n            Text(_count == 1 ? 'time' : 'times'),\n          ],\n        ),\n      ),\n      floatingActionButton: FloatingActionButton(\n        onPressed: _increment,\n        tooltip: 'Add one',\n        child: const Icon(Icons.add),\n      ),\n    );\n  }\n}\n"},{id:"list",nameKey:"flutter_example_list",name:"Task list with ListTile",code:"import 'package:flutter/material.dart';\n\nvoid main() => runApp(const MaterialApp(\n      debugShowCheckedModeBanner: false,\n      home: TaskList(),\n    ));\n\nclass Task {\n  Task(this.title, {this.done = false});\n  final String title;\n  bool done;\n}\n\nclass TaskList extends StatefulWidget {\n  const TaskList({super.key});\n\n  @override\n  State<TaskList> createState() => _TaskListState();\n}\n\nclass _TaskListState extends State<TaskList> {\n  final _tasks = [\n    Task('Run Flutter in the browser', done: true),\n    Task('Tap a task to check it off'),\n    Task('Swipe a task away'),\n    Task('Add a task of your own'),\n  ];\n\n  @override\n  Widget build(BuildContext context) {\n    final left = _tasks.where((t) => !t.done).length;\n    return Scaffold(\n      appBar: AppBar(title: Text('$left left to do')),\n      body: ListView.builder(\n        itemCount: _tasks.length,\n        itemBuilder: (context, i) {\n          final task = _tasks[i];\n          return Dismissible(\n            key: ValueKey(task),\n            onDismissed: (_) {\n              setState(() => _tasks.remove(task));\n              print('Removed \"${task.title}\"');\n            },\n            background: Container(color: Colors.red.shade100),\n            child: ListTile(\n              leading: Icon(\n                task.done\n                    ? Icons.check_circle\n                    : Icons.radio_button_unchecked,\n                color: task.done ? Colors.green : null,\n              ),\n              title: Text(\n                task.title,\n                style: TextStyle(\n                  decoration:\n                      task.done ? TextDecoration.lineThrough : null,\n                ),\n              ),\n              onTap: () => setState(() => task.done = !task.done),\n            ),\n          );\n        },\n      ),\n      floatingActionButton: FloatingActionButton(\n        onPressed: () => setState(\n          () => _tasks.add(Task('Task ${_tasks.length + 1}')),\n        ),\n        child: const Icon(Icons.add),\n      ),\n    );\n  }\n}\n"},{id:"form",nameKey:"flutter_example_form",name:"Sign-up form with TextField",code:"import 'package:flutter/material.dart';\n\nvoid main() => runApp(const MaterialApp(\n      debugShowCheckedModeBanner: false,\n      home: SignUpPage(),\n    ));\n\nclass SignUpPage extends StatefulWidget {\n  const SignUpPage({super.key});\n\n  @override\n  State<SignUpPage> createState() => _SignUpPageState();\n}\n\nclass _SignUpPageState extends State<SignUpPage> {\n  final _formKey = GlobalKey<FormState>();\n  final _name = TextEditingController();\n  final _email = TextEditingController();\n  bool _agreed = false;\n\n  @override\n  void dispose() {\n    _name.dispose();\n    _email.dispose();\n    super.dispose();\n  }\n\n  void _submit() {\n    if (!_formKey.currentState!.validate()) return;\n    print('Signed up: ${_name.text} <${_email.text}>');\n    ScaffoldMessenger.of(context).showSnackBar(\n      SnackBar(content: Text('Welcome, ${_name.text}!')),\n    );\n  }\n\n  @override\n  Widget build(BuildContext context) {\n    return Scaffold(\n      appBar: AppBar(title: const Text('Sign up')),\n      body: Form(\n        key: _formKey,\n        child: ListView(\n          padding: const EdgeInsets.all(16),\n          children: [\n            TextFormField(\n              controller: _name,\n              decoration: const InputDecoration(labelText: 'Name'),\n              validator: (v) =>\n                  (v ?? '').trim().isEmpty ? 'Enter your name' : null,\n            ),\n            const SizedBox(height: 12),\n            TextFormField(\n              controller: _email,\n              keyboardType: TextInputType.emailAddress,\n              decoration: const InputDecoration(labelText: 'Email'),\n              validator: (v) => (v ?? '').contains('@')\n                  ? null\n                  : 'Enter a valid email',\n            ),\n            CheckboxListTile(\n              value: _agreed,\n              onChanged: (v) => setState(() => _agreed = v!),\n              title: const Text('Send me weekly tips'),\n              contentPadding: EdgeInsets.zero,\n            ),\n            const SizedBox(height: 12),\n            FilledButton(\n              onPressed: _submit,\n              child: const Text('Create account'),\n            ),\n          ],\n        ),\n      ),\n    );\n  }\n}\n"},{id:"provider",nameKey:"flutter_example_provider",name:"Shopping cart with Provider",code:"import 'package:flutter/material.dart';\nimport 'package:provider/provider.dart';\n\nvoid main() {\n  runApp(\n    ChangeNotifierProvider(\n      create: (_) => Cart(),\n      child: const MaterialApp(\n        debugShowCheckedModeBanner: false,\n        home: ShopPage(),\n      ),\n    ),\n  );\n}\n\nclass Cart extends ChangeNotifier {\n  final List<String> _items = [];\n\n  List<String> get items => List.unmodifiable(_items);\n\n  void add(String item) {\n    _items.add(item);\n    print('Cart: $_items');\n    notifyListeners();\n  }\n\n  void clear() {\n    _items.clear();\n    notifyListeners();\n  }\n}\n\nconst fruits = ['Apple', 'Banana', 'Cherry', 'Mango', 'Pear'];\n\nclass ShopPage extends StatelessWidget {\n  const ShopPage({super.key});\n\n  @override\n  Widget build(BuildContext context) {\n    return Scaffold(\n      appBar: AppBar(\n        title: const Text('Fruit shop'),\n        actions: const [CartBadge()],\n      ),\n      body: ListView(\n        children: [\n          for (final fruit in fruits)\n            ListTile(\n              title: Text(fruit),\n              trailing: IconButton(\n                icon: const Icon(Icons.add_shopping_cart),\n                onPressed: () => context.read<Cart>().add(fruit),\n              ),\n            ),\n        ],\n      ),\n    );\n  }\n}\n\nclass CartBadge extends StatelessWidget {\n  const CartBadge({super.key});\n\n  @override\n  Widget build(BuildContext context) {\n    final count = context.watch<Cart>().items.length;\n    return TextButton.icon(\n      onPressed: () => context.read<Cart>().clear(),\n      icon: const Icon(Icons.shopping_cart),\n      label: Text('$count'),\n    );\n  }\n}\n"},{id:"riverpod",nameKey:"flutter_example_riverpod",name:"Temperature with Riverpod",code:"import 'package:flutter/material.dart';\nimport 'package:flutter_riverpod/flutter_riverpod.dart';\n\nvoid main() {\n  runApp(const ProviderScope(child: TemperatureApp()));\n}\n\nclass Celsius extends Notifier<double> {\n  @override\n  double build() => 20;\n\n  void warmer() => state += 1;\n  void cooler() => state -= 1;\n}\n\nfinal celsiusProvider =\n    NotifierProvider<Celsius, double>(Celsius.new);\n\n// A provider computed from another: it rebuilds when\n// the temperature changes.\nfinal fahrenheitProvider = Provider<double>(\n  (ref) => ref.watch(celsiusProvider) * 9 / 5 + 32,\n);\n\nclass TemperatureApp extends ConsumerWidget {\n  const TemperatureApp({super.key});\n\n  @override\n  Widget build(BuildContext context, WidgetRef ref) {\n    final c = ref.watch(celsiusProvider);\n    final f = ref.watch(fahrenheitProvider);\n    ref.listen(celsiusProvider, (_, next) {\n      print('Temperature: $next \xb0C');\n    });\n    return MaterialApp(\n      debugShowCheckedModeBanner: false,\n      home: Scaffold(\n        appBar: AppBar(title: const Text('Riverpod')),\n        body: Center(\n          child: Column(\n            mainAxisSize: MainAxisSize.min,\n            children: [\n              Text(\n                '${c.toStringAsFixed(0)} \xb0C',\n                style: const TextStyle(fontSize: 48),\n              ),\n              Text('${f.toStringAsFixed(1)} \xb0F'),\n              const SizedBox(height: 24),\n              Row(\n                mainAxisSize: MainAxisSize.min,\n                children: [\n                  IconButton.filledTonal(\n                    onPressed: ref.read(celsiusProvider.notifier).cooler,\n                    icon: const Icon(Icons.remove),\n                  ),\n                  const SizedBox(width: 16),\n                  IconButton.filled(\n                    onPressed: ref.read(celsiusProvider.notifier).warmer,\n                    icon: const Icon(Icons.add),\n                  ),\n                ],\n              ),\n            ],\n          ),\n        ),\n      ),\n    );\n  }\n}\n"},{id:"theme",nameKey:"flutter_example_theme",name:"Dark mode and themes",code:"import 'package:flutter/material.dart';\n\nvoid main() => runApp(const ThemeApp());\n\nclass ThemeApp extends StatefulWidget {\n  const ThemeApp({super.key});\n\n  @override\n  State<ThemeApp> createState() => _ThemeAppState();\n}\n\nclass _ThemeAppState extends State<ThemeApp> {\n  ThemeMode _mode = ThemeMode.light;\n  Color _seed = Colors.teal;\n\n  @override\n  Widget build(BuildContext context) {\n    final dark = _mode == ThemeMode.dark;\n    return MaterialApp(\n      debugShowCheckedModeBanner: false,\n      themeMode: _mode,\n      theme: ThemeData(colorSchemeSeed: _seed),\n      darkTheme: ThemeData(\n        colorSchemeSeed: _seed,\n        brightness: Brightness.dark,\n      ),\n      home: Scaffold(\n        appBar: AppBar(title: const Text('Themes')),\n        body: ListView(\n          padding: const EdgeInsets.all(16),\n          children: [\n            SwitchListTile(\n              title: const Text('Dark mode'),\n              value: dark,\n              onChanged: (on) {\n                setState(() {\n                  _mode = on ? ThemeMode.dark : ThemeMode.light;\n                });\n                print('Theme: ${on ? 'dark' : 'light'}');\n              },\n            ),\n            const SizedBox(height: 8),\n            Wrap(\n              spacing: 12,\n              children: [\n                for (final c in [\n                  Colors.teal,\n                  Colors.deepPurple,\n                  Colors.orange,\n                  Colors.pink,\n                ])\n                  GestureDetector(\n                    onTap: () => setState(() => _seed = c),\n                    child: CircleAvatar(\n                      backgroundColor: c,\n                      child: _seed == c\n                          ? const Icon(Icons.check, color: Colors.white)\n                          : null,\n                    ),\n                  ),\n              ],\n            ),\n            const SizedBox(height: 24),\n            const Card(\n              child: ListTile(\n                leading: Icon(Icons.palette),\n                title: Text('A card'),\n                subtitle: Text('Its colors come from the theme.'),\n              ),\n            ),\n            const SizedBox(height: 12),\n            FilledButton(onPressed: () {}, child: const Text('Button')),\n          ],\n        ),\n      ),\n    );\n  }\n}\n"},{id:"animation",nameKey:"flutter_example_animation",name:"Animated shape",code:"import 'dart:math';\n\nimport 'package:flutter/material.dart';\n\nvoid main() => runApp(const MaterialApp(\n      debugShowCheckedModeBanner: false,\n      home: ShapeShifter(),\n    ));\n\nclass ShapeShifter extends StatefulWidget {\n  const ShapeShifter({super.key});\n\n  @override\n  State<ShapeShifter> createState() => _ShapeShifterState();\n}\n\nclass _ShapeShifterState extends State<ShapeShifter> {\n  final _random = Random();\n  double _size = 120;\n  double _radius = 16;\n  Color _color = Colors.blue;\n\n  void _shuffle() {\n    setState(() {\n      _size = 80 + _random.nextDouble() * 160;\n      _radius = _random.nextDouble() * _size / 2;\n      _color = Color.fromARGB(\n        255,\n        _random.nextInt(256),\n        _random.nextInt(256),\n        _random.nextInt(256),\n      );\n    });\n    print('size ${_size.round()}, radius ${_radius.round()}');\n  }\n\n  @override\n  Widget build(BuildContext context) {\n    return Scaffold(\n      appBar: AppBar(title: const Text('Tap the shape')),\n      body: Center(\n        child: GestureDetector(\n          onTap: _shuffle,\n          child: AnimatedContainer(\n            duration: const Duration(milliseconds: 600),\n            curve: Curves.easeOutBack,\n            width: _size,\n            height: _size,\n            decoration: BoxDecoration(\n              color: _color,\n              borderRadius: BorderRadius.circular(_radius),\n            ),\n          ),\n        ),\n      ),\n    );\n  }\n}\n"}],a=o[0].code,r=e=>o.find(n=>n.id===e)||o[0],i="import 'package:flutter/material.dart';\n\nvoid main() {\n  runApp(\n    const MaterialApp(\n      home: Scaffold(\n        body: Center(child: Text('Hello, world!')),\n      ),\n    ),\n  );\n}\n"}}]);

@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<!-- saved from url=(0012)about:srcdoc -->
+<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+        
+        <title>My Playground</title>
+        <style>body {
+    font-family: system-ui, sans-serif;
+    padding: 24px;
+    color: #1b1b1f;
+}
+
+#greeting {
+    color: #3b82f6;
+}
+
+button {
+    padding: 8px 16px;
+    border-radius: 6px;
+    border: 1px solid #d1d5db;
+    cursor: pointer;
+}
+</style>
+    <style id="coddy-preview-defaults">:where(html) { min-height: 100%; background-color: #1f1f23; } :where(body) { margin: 0; min-height: 100vh; background-color: #1f1f23; color: #f4f4f5; }</style><script>
+(() => {
+    const send = (type, args) => {
+        parent.postMessage({
+            source: 'coddy-playground-preview',
+            type,
+            args: args.map((arg) => {
+                try {
+                    if (typeof arg === 'string') return arg;
+                    return JSON.stringify(arg);
+                } catch {
+                    return String(arg);
+                }
+            })
+        }, '*');
+    };
+    ['log', 'warn', 'error'].forEach((type) => {
+        const original = console[type];
+        console[type] = (...args) => {
+            send(type, args);
+            original.apply(console, args);
+        };
+    });
+    window.addEventListener('error', (event) => send('error', [event.message]));
+})();
+</script></head>
+    <body>
+        <h1 id="greeting">Hello, world!</h1>
+        <button id="btn">Click me</button>
+        <script>document.getElementById('btn').addEventListener('click', () => {
+    document.getElementById('greeting').textContent = 'You clicked!';
+});
+</script>
+        <div>
+            <span>test 1</span>
+            <span>test 1</span>
+            <span>test 1</span>
+        </div>
+    
+
+</body></html>
