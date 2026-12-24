@@ -4,37 +4,59 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Amazon</title>
-    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="headers.css" />
+    <link rel="stylesheet" href="products.css" />
   </head>
   <body>
     <div class="header">
-      <button id="amazon-btn">
-        <img
-          id="amazon-logo"
-          src="imagess/amazon-logo-white.png"
-          alt="Amazon Logo"
-        />
-      </button>
-      <div class="search-bar">
-        <input type="text" id="search-input" placeholder="Search" />
-        <button id="search-btn">
+      <div class="left-section">
+        <button id="amazon-btn">
           <img
-            id="search-logo"
-            src="imagess/search-icon.png"
-            alt="Search Logo"
+            id="amazon-icon"
+            src="imagess/amazon-logo-white.png"
+            alt="Amazon icon"
           />
         </button>
       </div>
-      <div class="btns-cart">
-        <div class="return-btns">
-          <button id="return-btn">Returns</button>
-          <button id="orders-btn">&Orders</button>
-        </div>
 
-        <button id="cart-btn">
+      <div class="middle-section">
+        <div class="search-bar">
+          <input type="text" id="search-input" placeholder="Search" />
+          <button id="search-btn">
+            <img
+              id="search-icon"
+              src="imagess/search-icon.png"
+              alt="Search icon"
+            />
+          </button>
+        </div>
+      </div>
+
+      <div class="right-section">
+        <!-- <div class="btns-cart"> -->
+        <!-- <button id="return-btn">Returns</button>
+        <button id="orders-btn">&Orders</button> -->
+        <a class="orders-link header-link" href="orders">
+          <span class="returns-text">Returns</span>
+          <span class="orders-text">&amp; Orders</span>
+        </a>
+
+        <!-- <button id="cart-btn">
           <img id="cart-logo" src="imagess/cart-icon.png" alt="Cart Logo" />
           Cart
-        </button>
+        </button> -->
+        <!-- </div> -->
+
+        <a class="cart-link header-link" href="checkout">
+          <img class="cart-icon" src="imagess/cart-icon.png" alt="Cart icon" />
+          <div
+            class="js-cart-quantity cart-quantity"
+            data-testid="cart-quantity"
+          >
+            0
+          </div>
+          <div class="cart-text">Cart</div>
+        </a>
       </div>
     </div>
 
@@ -43,7 +65,17 @@
       <div class="search-screen"></div>
     </div>
 
-    <script src="Home screen.js"></script>
-    <script src="Search screen.js"></script>
+    <script src="Home screen.js">
+      </script
+          <script src="Search screen.js">
+    </script>
   </body>
 </html>
+<!-- NOTE بالكتير 1pm يكون خلصان
+1- نظبط كل التعديلات الجديد وتقسيمة الكود الجديدة
+2- تعديلات CSS فالشكل فالهيدرز و والبرودكتس
+3- Added ,img
+4- الرقم بيزيد بعد ما بضغط add -->
+<!-- NOTE
+1-  السيرش ووقتها ابقى ابدأ فالتاسكات بتاعته
+-->

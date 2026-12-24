@@ -1,0 +1,183 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #ffff;
+}
+div {
+  display: block;
+  unicode-bidi: isolate;
+}
+
+.home-screen > div {
+  padding: 40px 25px 25px;
+  border-right: 1px solid rgb(231, 231, 231);
+  border-bottom: 1px solid rgb(231, 231, 231);
+  display: flex;
+  flex-direction: column;
+  flex-wrap: wrap;
+}
+.home-screen {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  grid-auto-rows: minmax(70px, auto);
+}
+
+.product-image {
+  height: 162.2px;
+  width: 180px;
+}
+.header {
+  display: flex;
+  justify-content: space-between;
+  padding: 10px;
+  background-color: #000000;
+  color: white;
+  width: 98.7%;
+  max-height: 40px;
+  align-items: center;
+  gap: 10px;
+}
+
+.btns-cart {
+  display: flex;
+  /* justify-content: space-between; */
+  /* align-items: center; */
+  gap: 10px;
+  /* margin-left: auto; */
+}
+
+#amazon-icon {
+  padding: 0px;
+  width: 100px;
+  border: none;
+  cursor: pointer;
+}
+#amazon-btn {
+  background-color: transparent;
+  padding: 0px;
+  border: none;
+  cursor: pointer;
+  padding-left: 10px;
+  padding-top: 8px;
+}
+#search-input {
+  padding: 1px 2px 1px;
+  width: 100%;
+  border-top-left-radius: 4px;
+  font-size: 15px;
+  padding-left: 17px;
+  box-sizing: border-box;
+  border-right: none;
+  outline: none;
+  border: none;
+  border-bottom-left-radius: 4px;
+  gap: 10px;
+}
+.middle-section {
+  /* display: flex; */
+  /* margin-left: auto; */
+  flex-grow: 1;
+  /* margin-right: -95px; */
+  justify-content: center;
+  margin-left: 85px;
+  /* align-items: center; */
+}
+.search-bar {
+  display: flex;
+  margin-left: auto;
+  margin-right: auto;
+  max-width: 850px;
+
+  /* flex-grow: 1; */
+  /* margin-trim: 100px; */
+}
+#search-btn {
+  background-color: #febd69;
+  border: none;
+  padding: 5px 10px;
+  cursor: pointer;
+  border-top-right-radius: 4px;
+  border-left: none;
+  border-bottom-right-radius: 4px;
+}
+#search-icon {
+  width: 25px;
+  height: 26px;
+}
+.cart-icon {
+  width: 50px;
+  height: 34px;
+}
+
+/* #cart-btn {
+  font-size: 16px;
+  font-weight: bold;
+  align-items: center;
+} */
+.returns-text,
+.orders-text {
+  border: none;
+  cursor: pointer;
+  border-radius: 4px;
+  border: none;
+  color: white;
+  background-color: transparent;
+  display: block;
+}
+.orders-text {
+  font-weight: bold;
+}
+
+/* #return-btn {
+  display: block;
+}
+#orders-btn {
+  display: block;
+  font-size: bold;
+  font-size: 20px;
+} */
+
+/* NOTE لما بقلل الوديث من فوق الباتنز الي فالهيدرز بيخشوا فالسيرش بار تبقى تعدلها */
+
+.cart-link {
+  display: flex;
+  align-items: flex-end;
+  position: relative;
+}
+.cart-icon {
+  width: 50px;
+}
+.cart-quantity {
+  color: rgb(240, 136, 4);
+  position: absolute;
+  font-size: 16px;
+  font-weight: 700;
+  top: 4px;
+  left: 22px;
+  width: 26px;
+  text-align: center;
+}
+.cart-text {
+  margin-top: 12px;
+  font-size: 15px;
+  font-weight: 700;
+  color: white;
+}
+.header-link {
+  text-decoration: none;
+  /* border: 1px solid rgba(0, 0, 0, 0); */
+  padding: 6px;
+  border-radius: 2px;
+  cursor: pointer;
+  /* display: flex; */
+}
+.header-link:hover {
+  border: 1px solid white;
+}
+.right-section {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  /* display: block; */
+}

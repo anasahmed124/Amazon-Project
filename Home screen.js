@@ -32,65 +32,41 @@ async function fetchData() {
 
       const review = document.createElement("div");
       review.classList.add("product-review");
-
-      const ratingImages = document.createElement("div");
-      review.classList.add("product-images");
-
       review.appendChild(rating);
       if (numrRating === 5) {
         const imageRating5 = document.createElement("img");
-        imageRating5.classList.add("product-rating5-image");
-        ratingImages.appendChild(imageRating5);
-        rating.textContent = numrRating;
-
+        imageRating5.classList.add("products-image");
         imageRating5.src = "imagess/rating5.jpeg";
-        card.appendChild(rating);
-        card.appendChild(imageRating5);
+
+        rating.textContent = numrRating;
         review.appendChild(imageRating5);
       } else if (numrRating === 4) {
         const imageRating4 = document.createElement("img");
-        imageRating4.classList.add("product-rating4-image");
-        ratingImages.appendChild(imageRating4);
-
+        imageRating4.classList.add("products-image");
         imageRating4.src = "imagess/rating4.jpeg";
-        rating.textContent = numrRating;
-        card.appendChild(rating);
 
-        card.appendChild(imageRating4);
+        rating.textContent = numrRating;
         review.appendChild(imageRating4);
       } else if (numrRating === 3) {
         const imageRating3 = document.createElement("img");
-        imageRating3.classList.add("product-rating3-image");
-        ratingImages.appendChild(imageRating3);
-
+        imageRating3.classList.add("products-image");
         imageRating3.src = "imagess/rating3.jpeg";
-        rating.textContent = numrRating;
-        card.appendChild(rating);
 
-        card.appendChild(imageRating3);
+        rating.textContent = numrRating;
         review.appendChild(imageRating3);
       } else if (numrRating === 2) {
         const imageRating2 = document.createElement("img");
-        imageRating2.classList.add("product-rating2-image");
-        ratingImages.appendChild(imageRating2);
-
+        imageRating2.classList.add("products-image");
         imageRating2.src = "imagess/rating2.jpeg";
-        rating.textContent = numrRating;
-        card.appendChild(rating);
 
-        card.appendChild(imageRating2);
+        rating.textContent = numrRating;
         review.appendChild(imageRating2);
       } else if (numrRating === 1) {
         const imageRating1 = document.createElement("img");
-        imageRating1.classList.add("product-rating1-image");
-        ratingImages.appendChild(imageRating1);
+        imageRating1.classList.add("products-image");
+        imageRating1.src = "imagess/rating1.jpeg";
 
         rating.textContent = numrRating;
-
-        imageRating1.src = "imagess/rating1.jpeg";
-        card.appendChild(rating);
-
-        card.appendChild(imageRating1);
         review.appendChild(imageRating1);
       }
 
@@ -98,12 +74,12 @@ async function fetchData() {
 
       }*/
 
-      const random = document.createElement("q");
+      const random = document.createElement("span");
       random.classList.add("product-random");
       random.textContent = `(${getRndInteger()})`;
-
-      card.appendChild(random);
       review.appendChild(random);
+
+      // card.appendChild(random);
 
       card.appendChild(review);
       const price = document.createElement("p");
