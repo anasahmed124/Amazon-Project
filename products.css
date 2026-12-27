@@ -45,6 +45,7 @@
   /* margin: 0px 6px 6px 0px; */
   display: flex;
   /* border: 2px solid red; */
+  margin-top: 5px;
 }
 /* product-rating ,products-image,random */
 .products-image {
@@ -59,12 +60,12 @@
   font-weight: 700;
 }
 
-.product-added {
+.product-addcart-text {
   color: rgb(6, 125, 98);
   font-size: 16px;
   align-items: center;
   margin-bottom: 8px;
-  width: 100%;
+  width: 80%;
   height: 20px;
   padding: 0px 0px 8px;
 }
@@ -86,4 +87,15 @@
 }
 .product-random {
   color: #017cb6;
+}
+.products-checkmark-img {
+  width: 20px;
+  height: 20px;
+  margin-bottom: 4px;
+}
+.added-card {
+  display: flex;
+  align-items: center;
+  /* justify-content: center; */
+  gap: 5px;
 }

@@ -1,3 +1,44 @@
+const homeScreen = document.querySelector(".home-screen");
+const searchScreen = document.querySelector(".search-screen");
+const searchBtn = document.getElementById("search-btn");
+
+let cartQuantityElem = document.querySelector(".js-cart-quantity");
+let cartQuantity = 0;
+homeScreen.addEventListener("click", (event) => {
+  // cartQuantity++;
+  // cartQuantityElem.textContent = cartQuantity;
+  // const clickedElement = event.target.closest(".button");
+  const button = event.target.closest(".product-button");
+  if (button === null) return;
+  // closest()
+
+  // console.log(clickedElement);
+  // ------------------------------------------------------------------
+
+  const card = button.closest(".product-card");
+  const select = card.querySelector(".product-select");
+  const addedCartText = card.querySelector(".product-addcart-text");
+  const addedCartImage = card.querySelector(".added-card img");
+  handleClick(select);
+
+  addedCartText.textContent = `Added`;
+
+  addedCartImage.classList.add("products-checkmark-img");
+  addedCartImage.src = "imagess/checkmark.png";
+
+  addedCartImage.hidden = false;
+
+  setTimeout(() => {
+    addedCartText.textContent = "";
+    // addedCartImage.src = "";
+    addedCartImage.hidden = true;
+  }, 2000);
+});
+function handleClick(select) {
+  cartQuantity += Number(select.value);
+  cartQuantityElem.textContent = cartQuantity;
+}
+
 function getRndInteger() {
   return Math.floor(Math.random() * (3000 - 20 + 1)) + 20;
 }
@@ -8,9 +49,13 @@ async function fetchData() {
     const response = await fetch(`https://dummyjson.com/products`);
 
     const data = await response.json();
+
     console.log(data);
     searchScreen.hidden = true;
-
+    // evet delegation
+    // تقسيم الفانكشنز اكتر , كل واحدة ليها دور وخلصت
+    // varibals فق=وق
+    // button parent evet listens
     data.products.forEach((product) => {
       const card = document.createElement("div");
       card.classList.add("product-card");
@@ -86,6 +131,7 @@ async function fetchData() {
       price.classList.add("product-price");
       price.textContent = `$${product.price}`;
       card.appendChild(price);
+      // console.log({ cartQuantity });
 
       const select = document.createElement("select");
       select.classList.add("product-select");
@@ -96,23 +142,26 @@ async function fetchData() {
         option.textContent = i;
         select.appendChild(option);
       }
+
       card.appendChild(select);
 
       const button = document.createElement("button");
 
-      const addedCart = document.createElement("p");
-      addedCart.classList.add("product-added");
-      addedCart.textContent = "";
+      //
 
-      button.addEventListener("click", () => {
-        addedCart.classList.add("product-addcart-text");
-        addedCart.textContent = `Added`;
-        setTimeout(() => {
-          addedCart.textContent = "";
-        }, 2000);
-      });
-      card.appendChild(addedCart);
+      const addedCartImage = document.createElement("img");
 
+      const addedCartText = document.createElement("h3");
+      addedCartText.classList.add("product-addcart-text");
+      addedCartText.textContent = "";
+      const addedBox = document.createElement("div");
+      addedBox.classList.add("added-card");
+
+      // button.addEventListener("click", () => {});
+      addedBox.appendChild(addedCartImage);
+
+      addedBox.appendChild(addedCartText);
+      card.appendChild(addedBox);
       button.classList.add("product-button");
       button.textContent = "Add to Cart";
       card.appendChild(button);
@@ -123,12 +172,12 @@ async function fetchData() {
     console.error("Error fetching data:", error);
   }
 }
-const homeScreen = document.querySelector(".home-screen");
-const searchScreen = document.querySelector(".search-screen");
-const searchBtn = document.getElementById("search-btn");
-
 searchBtn.addEventListener("click", () => {
   homeScreen.hidden = true;
   searchScreen.hidden = false;
   fetchSearchData();
 });
+
+// const handleRender = async () => {
+//   const data = await fetchData();
+// };
